@@ -21,6 +21,24 @@
 .document-preview.letter-style .doc-foot{text-align:left;font:10px Arial,sans-serif}
 .document-preview.letter-style[data-template="letter-youtube-style"] .doc-top{border-bottom:0;padding-bottom:4px}
 .document-preview.letter-style[data-template="letter-youtube-style"] .doc-brand{font-size:16px;font-weight:700}
+/* Lettre argentée institutionnelle : inspiration de mise en page, sans identité tierce */
+.document-preview.letter-style.letter-youtube-style{background:#eceef0!important;color:#111!important;font-family:Arial,Helvetica,sans-serif!important;font-size:12px;line-height:1.4;padding:54px 15%;min-height:1040px;border:0;box-shadow:none;max-width:760px}
+.document-preview.letter-style.letter-youtube-style .doc-top{display:flex;flex-direction:column;align-items:center;text-align:center;border:0;padding:0 0 46px}
+.document-preview.letter-style.letter-youtube-style .doc-brand{font:700 17px Arial,sans-serif;letter-spacing:0;text-align:center;color:#111}
+.document-preview.letter-style.letter-youtube-style h3{text-align:left;font:400 12px/1.4 Arial,sans-serif;margin:18px 0}
+.document-preview.letter-style.letter-youtube-style .doc-meta{font:12px/1.4 Arial,sans-serif;color:#111;margin:0 0 18px}
+.document-preview.letter-style.letter-youtube-style .letter-to{margin:0 0 16px;font:12px/1.4 Arial,sans-serif}
+.document-preview.letter-style.letter-youtube-style .doc-body{font:12px/1.4 Arial,sans-serif;min-height:250px;white-space:pre-wrap;color:#111}
+.document-preview.letter-style.letter-youtube-style .letter-regards{font:12px/1.4 Arial,sans-serif;margin-top:24px;color:#111}
+.document-preview.letter-style.letter-youtube-style .doc-sign{text-align:left;margin-top:12px}
+.document-preview.letter-style.letter-youtube-style .signature-image{display:block;max-width:190px;max-height:75px;object-fit:contain;object-position:left center;margin:5px 0 8px}
+.document-preview.letter-style.letter-youtube-style .signature{display:none!important}
+.document-preview.letter-style.letter-youtube-style .sign-label{display:none}
+.document-preview.letter-style.letter-youtube-style .sign-role{font:12px/1.4 Arial,sans-serif;color:#111}
+.document-preview.letter-style.letter-youtube-style .doc-foot{border:0;margin-top:34px;padding:0;font:10px Arial,sans-serif;color:#555}
+.document-preview .signature-image{display:block;max-width:190px;max-height:75px;object-fit:contain;margin:4px auto 8px}
+@media(max-width:600px){.document-preview.letter-style.letter-youtube-style{padding:34px 9%;min-height:0}}
+@media print{.document-preview.letter-style.letter-youtube-style{-webkit-print-color-adjust:exact;print-color-adjust:exact;min-height:260mm;padding:18mm 15%}}
 .document-preview.certificate-style{border:8px double #b9a16c;padding:38px 44px;background:linear-gradient(135deg,#fff,#fffdf7)}
 .document-preview.certificate-style .doc-top{border:0}
 .document-preview.receipt-style{font-family:Arial,Helvetica,sans-serif;max-width:650px;min-height:520px;padding:34px 38px}
@@ -54,6 +72,49 @@
 
 @media(max-width:560px){header{padding:28px 14px 34px}main{padding:18px 12px 120px}.card{padding:18px;border-radius:19px}.social-dock{left:12px;right:12px;bottom:12px;align-items:stretch}.social-dock a{text-align:center;padding:11px 12px;font-size:.82rem}footer{padding-bottom:130px}.clock-box{width:100%}.editor-grid{grid-template-columns:1fr}.document-preview{padding:28px 20px;min-height:580px}}
 @media print{body{background:#fff!important}body *{visibility:hidden!important}#printArea,#printArea *{visibility:visible!important}#printArea{display:block!important;position:absolute;left:0;top:0;width:100%;margin:0;padding:0}#printArea .document-preview{box-shadow:none;border:0;margin:0 auto;max-width:none;min-height:0;padding:25mm 20mm;page-break-inside:avoid}.no-print{display:none!important}@page{size:A4;margin:0}}
+
+/* Bibliothèque de designs premium — chaque carte a une vraie identité visuelle */
+.document-preview{overflow:hidden;isolation:isolate}
+.document-preview .document-logo{max-width:105px;max-height:70px;object-fit:contain;display:block;margin:0 auto 10px}
+.document-preview .cert-kicker{font:700 10px Inter,sans-serif;letter-spacing:3px;margin-top:8px;color:var(--design-accent,#9b7b3e)}
+.document-preview .cert-intro{text-align:center;font:16px/1.6 Georgia,serif;margin:24px 0 12px}
+.document-preview .cert-recipient{text-align:center;font:700 30px/1.2 Georgia,serif;margin:14px 0 22px;color:var(--design-ink,#25233a)}
+.document-preview.certificate-style .doc-body{text-align:center;min-height:0;max-width:620px;margin:0 auto;font:15px/1.8 Georgia,serif}
+.document-preview .cert-issued{text-align:center;margin:25px 0 8px;font:12px Inter,sans-serif}
+.document-preview .doc-sign{position:relative;z-index:2}
+.document-preview .signature{font-family:'Great Vibes','Segoe Script',cursive!important;font-size:43px!important;font-style:normal!important;font-weight:400!important;letter-spacing:.15px!important;color:#101c32!important;border:0!important;transform:rotate(-5deg);padding:0 12px 2px!important;line-height:1.05;text-shadow:0 1px 0 #101c3222}
+.document-preview .sign-label,.document-preview .sign-role{font:11px Inter,sans-serif;color:#45445a}
+.document-preview .doc-qr-wrap{display:flex;align-items:center;gap:10px;margin-top:18px;font:10px Inter,sans-serif;color:#555}
+.document-preview .doc-qr-wrap .doc-qr{width:76px;height:76px;margin:0}
+.document-preview .letter-to{margin:18px 0;font-size:13px}
+.document-preview .letter-regards{margin-top:25px;font-size:13px}
+.document-preview .design-corner{display:none;position:absolute;pointer-events:none;z-index:0}
+/* Certificats : 8 identités distinctes */
+.document-preview.cert-luxe-noir{--design-accent:#c7a65b;--design-ink:#24211d;background:#fffdf7;border:12px solid #222;padding:38px 48px}
+.document-preview.cert-luxe-noir:before{content:'';position:absolute;inset:9px;border:2px solid #c7a65b;pointer-events:none}
+.document-preview.cert-luxe-noir .doc-brand{color:#27231b;letter-spacing:3px}.document-preview.cert-luxe-noir h3{color:#9a7838;font:700 31px Georgia,serif;letter-spacing:4px}
+.document-preview.cert-royal-bleu{--design-accent:#b8a05a;--design-ink:#15345b;border:10px solid #183b66;background:#f8fbff;padding:42px 48px}
+.document-preview.cert-royal-bleu:before{content:'';position:absolute;inset:8px;border:1px solid #c5a85f}.document-preview.cert-royal-bleu h3{color:#183b66;font:700 30px Georgia,serif;letter-spacing:2px}
+.document-preview.cert-minimal-ivoire{--design-accent:#8c7758;--design-ink:#39342e;border:1px solid #d8cdbb;background:#fffefa;padding:52px 58px}.document-preview.cert-minimal-ivoire .doc-top{border-bottom:1px solid #d8cdbb}.document-preview.cert-minimal-ivoire h3{font:500 27px Georgia,serif;color:#7b694f;letter-spacing:3px}
+.document-preview.cert-laurier{--design-accent:#a58a4a;--design-ink:#31543d;border:8px double #9e884e;background:#fbfff9;padding:40px 48px}.document-preview.cert-laurier:before{content:'❧';position:absolute;top:22px;left:25px;font-size:44px;color:#6c8b70}.document-preview.cert-laurier:after{content:'❧';position:absolute;top:22px;right:25px;font-size:44px;color:#6c8b70}.document-preview.cert-laurier h3{color:#31543d;font:700 29px Georgia,serif}
+.document-preview.cert-modern-violet{--design-accent:#8264b6;--design-ink:#4e347b;border:0;background:linear-gradient(135deg,#fff 0 76%,#f0eaff 76%);padding:46px 48px}.document-preview.cert-modern-violet:before{content:'';position:absolute;left:0;top:0;bottom:0;width:12px;background:linear-gradient(#8d6ac5,#c6a8ec)}.document-preview.cert-modern-violet h3{color:#694a9b;font:800 28px Inter,sans-serif}
+.document-preview.cert-emerald{--design-accent:#c6a45a;--design-ink:#174d42;border:10px solid #174d42;background:#fbfffd;padding:42px 48px}.document-preview.cert-emerald:before{content:'';position:absolute;inset:8px;border:1px solid #c6a45a}.document-preview.cert-emerald h3{color:#174d42;font:700 30px Georgia,serif}
+.document-preview.cert-academy{--design-accent:#a17b35;--design-ink:#203b5b;border:5px solid #203b5b;background:#fff;padding:38px 52px}.document-preview.cert-academy:before{content:'✦';position:absolute;top:22px;left:50%;transform:translateX(-50%);font-size:25px;color:#a17b35}.document-preview.cert-academy h3{color:#203b5b;font:700 27px Georgia,serif}
+.document-preview.cert-signature{--design-accent:#b28e53;--design-ink:#2b3445;border:2px solid #b28e53;background:#fffdf9;padding:48px 55px}.document-preview.cert-signature .cert-recipient{font:italic 34px Georgia,serif;color:#34465d}.document-preview.cert-signature h3{color:#98733d;font:600 28px Georgia,serif;letter-spacing:2px}
+/* Reçus : six présentations professionnelles */
+.document-preview.receipt-style{position:relative;background:#fff}
+.document-preview.receipt-luxe{border:2px solid #b69755;background:#fffdf8;padding:38px}.document-preview.receipt-luxe .doc-top{border-bottom:2px solid #b69755}.document-preview.receipt-luxe h3{color:#8c6a2e}
+.document-preview.receipt-corporate{border-top:12px solid #204c79;background:#fff;padding:34px}.document-preview.receipt-corporate .doc-brand{color:#204c79}.document-preview.receipt-corporate .receipt-total{background:#204c79;color:#fff}
+.document-preview.receipt-modern{border:0;background:linear-gradient(145deg,#fff,#f5f0ff);padding:36px}.document-preview.receipt-modern .doc-top{border:0}.document-preview.receipt-modern h3{color:#7253a4}.document-preview.receipt-modern .receipt-total{background:#7656a8;color:#fff;border-radius:12px}
+.document-preview.receipt-emerald{border:2px solid #246453;background:#fbfffd;padding:36px}.document-preview.receipt-emerald .doc-brand{color:#246453}.document-preview.receipt-emerald .receipt-total{background:#246453;color:#fff}
+.document-preview.receipt-thermal{max-width:430px;min-height:0;padding:25px 28px;border:1px dashed #777;font-family:'Courier New',monospace}.document-preview.receipt-thermal .doc-top{text-align:center;border-bottom:1px dashed #777}.document-preview.receipt-thermal h3{text-align:center;font:700 17px 'Courier New',monospace}.document-preview.receipt-thermal .receipt-table{font:12px 'Courier New',monospace}.document-preview.receipt-thermal .receipt-total{background:#f1f1f1;font:700 14px 'Courier New',monospace}
+.document-preview.receipt-clean{border:1px solid #e3e7ed;padding:40px;background:#fff}.document-preview.receipt-clean .doc-top{border-bottom:1px solid #e3e7ed}.document-preview.receipt-clean h3{color:#3e536a}
+.mini-paper .mini-name{text-align:center;font:italic 8px Georgia,serif;margin:7px 0;color:#333}.mini-paper .mini-sign{text-align:right;margin-top:9px;font:italic 9px Georgia,serif;color:#283c55}.mini-paper .mini-total{margin-top:10px;padding:5px;background:#edf0f4;text-align:right;font-weight:bold}
+.mini-paper.cert-luxe-noir{border:4px double #b99a53;background:#fffdf5}.mini-paper.cert-royal-bleu{border:4px solid #234d7c;background:#f7fbff}.mini-paper.cert-minimal-ivoire{border:1px solid #cbbd9e}.mini-paper.cert-laurier{border:4px double #718b68}.mini-paper.cert-modern-violet{border-left:6px solid #8d6ac5;background:#faf7ff}.mini-paper.cert-emerald{border:4px double #246453}.mini-paper.cert-academy{border:3px solid #203b5b}.mini-paper.cert-signature{border:2px solid #b28e53;background:#fffdf9}
+.mini-paper.receipt-luxe{border:2px solid #b69755}.mini-paper.receipt-corporate{border-top:5px solid #204c79}.mini-paper.receipt-modern{background:#f8f4ff}.mini-paper.receipt-emerald{border-top:5px solid #246453}.mini-paper.receipt-thermal{border:1px dashed #777;font-family:monospace}.mini-paper.receipt-clean{border:1px solid #e3e7ed}
+.language-choice small{display:block;color:#77758e;font-size:.76rem;margin-top:5px;line-height:1.5}
+
+.template-gallery .template-card{min-width:0}.template-thumb .mini-paper{box-shadow:0 3px 10px #17243a18}#templateSearch{margin:8px 0 12px}#loadMoreTemplates{width:100%;margin:10px 0 16px}
 </style>
 </head>
 <body>
@@ -78,10 +139,10 @@
 <button type="button" class="type-card" data-kind="receipt"><span class="type-icon">🧾</span><b>Reçu</b><small>Paiement, acompte, vente…</small></button>
 <button type="button" class="type-card" data-kind="letter"><span class="type-icon">📄</span><b>Document</b><small>Lettre, attestation, avis…</small></button>
 </div>
-<div class="no-print"><h3 style="font-size:1rem;margin:18px 0 8px;color:#514d70">Choisissez un modèle visuellement</h3><div id="templateGrid" class="template-gallery"></div></div>
+<div class="no-print"><h3 style="font-size:1rem;margin:18px 0 8px;color:#514d70">Bibliothèque de modèles premium</h3><p id="templateCount" class="muted">500 modèles disponibles</p><input id="templateSearch" type="search" placeholder="Rechercher un design…" aria-label="Rechercher un modèle"><div id="templateGrid" class="template-gallery"></div><button type="button" class="secondary" id="loadMoreTemplates">Afficher plus de modèles</button></div>
 <div id="templateEditor" class="hidden">
 <div id="editorFields" class="editor-grid no-print"></div>
-<div class="row no-print"><button type="button" class="secondary" id="previewCreatedBtn">Actualiser l’aperçu</button><button type="button" id="saveCreatedBtn">Enregistrer dans Supabase</button></div>Actualiser l’aperçu</button><button type="button" id="saveCreatedBtn">Enregistrer dans Supabase</button></div>
+<div class="row no-print"><button type="button" class="secondary" id="previewCreatedBtn">Actualiser l’aperçu</button><button type="button" id="saveCreatedBtn">Enregistrer dans Supabase</button></div>
 </div>
 <div id="createdMsg"></div>
 <div id="printArea"><div id="createdPreview" class="document-preview"><div class="doc-top"><div class="doc-brand">CHRISPIN OFFICIAL</div><div>Document professionnel</div></div><h3>APERÇU DU MODÈLE</h3><div class="doc-body">Sélectionnez un modèle pour afficher son aperçu.</div></div></div>
@@ -127,41 +188,82 @@ $('closeQr').onclick=()=>$('qrCard').classList.add('hidden');
 /* Centre de création — modèles, formulaires dédiés et bibliothèque Supabase */
 const creationTemplates={
  certificate:[
-  ['cert-general','Certificat professionnel','Présentation institutionnelle'],['cert-training','Certificat de formation','Formation et compétences'],['cert-completion','Certificat de réussite','Réussite et validation'],['cert-participation','Certificat de participation','Événement et séminaire'],['cert-work','Certificat de travail','Expérience professionnelle'],['cert-intern','Certificat de stage','Stage professionnel'],['cert-excellence','Certificat d’excellence','Distinction et mérite'],['cert-achievement','Certificat de mérite','Reconnaissance'],['cert-computer','Certificat informatique','Compétences numériques'],['cert-language','Certificat de langue','Compétences linguistiques'],['cert-volunteer','Certificat de bénévolat','Engagement'],['cert-service','Certificat de service','Prestation réalisée']
+  ['cert-general','Certificat professionnel','Présentation institutionnelle'],['cert-training','Certificat de formation','Formation et compétences'],['cert-completion','Certificat de réussite','Réussite et validation'],['cert-participation','Certificat de participation','Événement et séminaire'],['cert-work','Certificat de travail','Expérience professionnelle'],['cert-intern','Certificat de stage','Stage professionnel'],['cert-excellence','Certificat d’excellence','Distinction et mérite'],['cert-achievement','Certificat de mérite','Reconnaissance'],['cert-computer','Certificat informatique','Compétences numériques'],['cert-language','Certificat de langue','Compétences linguistiques'],['cert-volunteer','Certificat de bénévolat','Engagement'],['cert-service','Certificat de service','Prestation réalisée'],['cert-luxe-noir','Prestige noir & or','Cadre luxe, sceau et filets dorés'],['cert-royal-bleu','Royal bleu','Style académique bleu profond'],['cert-minimal-ivoire','Ivoire minimal','Élégance épurée et typographie fine'],['cert-laurier','Lauriers classiques','Couronne de laurier et médaillon'],['cert-modern-violet','Modern violet','Géométrique contemporain'],['cert-emerald','Émeraude premium','Vert profond et détails dorés'],['cert-academy','Académique officiel','Mise en page universitaire'],['cert-signature','Signature prestige','Grand nom et signature manuscrite']
  ],
  letter:[
-  ['letter-business','Lettre professionnelle','Correspondance officielle'],['letter-reference','Lettre de recommandation','Référence professionnelle'],['letter-employment','Attestation de travail','Emploi'],['letter-invitation','Lettre d’invitation','Invitation officielle'],['letter-notice','Avis officiel','Communication'],['letter-request','Lettre de demande','Demande formelle'],['letter-thanks','Lettre de remerciement','Remerciement'],['letter-youtube-style','Lettre institutionnelle','Style administratif sobre']
+  ['letter-youtube-style','Lettre argentée institutionnelle','Modèle prioritaire · papier gris argenté, Arial, marges larges et mise en page épurée'],['letter-business','Lettre professionnelle','Correspondance officielle'],['letter-reference','Lettre de recommandation','Référence professionnelle'],['letter-employment','Attestation de travail','Emploi'],['letter-invitation','Lettre d’invitation','Invitation officielle'],['letter-notice','Avis officiel','Communication'],['letter-request','Lettre de demande','Demande formelle'],['letter-thanks','Lettre de remerciement','Remerciement']
  ],
  receipt:[
-  ['receipt-payment','Reçu de paiement','Paiement intégral'],['receipt-deposit','Reçu d’acompte','Acompte reçu'],['receipt-partial','Reçu de paiement partiel','Solde restant'],['receipt-mobile','Reçu Mobile Money','Paiement mobile'],['receipt-sale','Reçu de vente','Vente de produit'],['receipt-service','Reçu de service','Prestation'],['receipt-business','Reçu professionnel','Entreprise'],['receipt-minimal','Reçu minimal','Format simple et compact']
+  ['receipt-payment','Reçu de paiement','Paiement intégral'],['receipt-deposit','Reçu d’acompte','Acompte reçu'],['receipt-partial','Reçu de paiement partiel','Solde restant'],['receipt-mobile','Reçu Mobile Money','Paiement mobile'],['receipt-sale','Reçu de vente','Vente de produit'],['receipt-service','Reçu de service','Prestation'],['receipt-business','Reçu professionnel','Entreprise'],['receipt-minimal','Reçu minimal','Format simple et compact'],['receipt-luxe','Luxe noir & or','Reçu élégant à bordure dorée'],['receipt-corporate','Corporate bleu','Facturation professionnelle'],['receipt-modern','Moderne violet','Blocs graphiques et total marqué'],['receipt-emerald','Émeraude','Style premium vert profond'],['receipt-thermal','Ticket compact','Format ticket de caisse'],['receipt-clean','Blanc minimal','Mise en page claire et aérée']
  ]
 };
-let creationKind='certificate',selectedTemplate='',lastCreated=null,logoData='',editingCreatedId=null,currentQrUrl='';
+// Bibliothèques étendues : 500 designs de certificats, 500 reçus et 30 documents.
+const premiumPalettes=[
+ ['Noir & or','#b99a53','#211d19','#fffdf7'],['Bleu royal','#2c5684','#173451','#f7fbff'],['Ivoire classique','#b8a17c','#514537','#fffdf7'],['Émeraude','#c5a65b','#174d42','#f8fffb'],['Bordeaux prestige','#b88b75','#542b39','#fffafa'],['Bleu nuit','#b6a1d8','#222b48','#fafaff'],['Violet impérial','#a58bd0','#49366b','#fcfaff'],['Vert sauge','#8caa91','#34513c','#fbfdf9'],['Argent & ardoise','#9ba8b8','#344252','#fbfcfe'],['Rose poudré','#c89ca9','#684653','#fffafb'],['Cuivre élégant','#bd875d','#583b2c','#fffaf5'],['Turquoise','#62aaa7','#1e5555','#f7ffff'],['Marine & champagne','#c5ad82','#263d59','#fffdf8'],['Prune','#b59ab8','#50364f','#fffaff'],['Charbon minimal','#929292','#292929','#ffffff'],['Bleu glacier','#83b9d1','#24495d','#f8fdff'],['Rouge cardinal','#c28c8c','#632e35','#fffafa'],['Olive & or','#b4a15c','#48502b','#fffef6'],['Lavande','#b7a8d8','#51466f','#fdfbff'],['Sable premium','#b69a76','#594a39','#fffdf8']
+];
+const premiumLayouts=['double','frame','side','corner','minimal','seal','laurel','geometric','classic','modern','ribbon','arch','split','line','ornate','editorial','medallion','asymmetric','borderless','certificate','botanical','art-deco','monogram','diagonal','gallery'];
+function generatedDesign(kind,index){
+ const pal=premiumPalettes[index%premiumPalettes.length],layout=premiumLayouts[Math.floor(index/premiumPalettes.length)%premiumLayouts.length];
+ const [name,accent,ink,paper]=pal; const n=index%20;
+ let border=['double','ornate','certificate'].includes(layout)?`5px double ${accent}`:['frame','classic','seal','medallion'].includes(layout)?`3px solid ${accent}`:['side','ribbon'].includes(layout)?`0 0 0 0 transparent`:`1px solid ${accent}66`;
+ let background= n%4===0?`linear-gradient(135deg,${paper},#ffffff)`:`${paper}`;
+ let extra=layout==='side'?`border-left:12px solid ${accent};`:layout==='corner'?`border-top:8px solid ${accent};`:layout==='geometric'?`background:linear-gradient(135deg,${paper} 0 82%,${accent}22 82%);`:layout==='split'?`background:linear-gradient(90deg,${accent}12 0 18%,${paper} 18%);`:layout==='ribbon'?`border-top:14px solid ${accent};`:layout==='arch'?`border-radius:42px 42px 4px 4px;border:2px solid ${accent};`:layout==='line'?`border-top:1px solid ${accent};border-bottom:1px solid ${accent};`:layout==='editorial'?`border-left:3px solid ${accent};border-bottom:3px solid ${accent};`:layout==='asymmetric'?`border:0;border-right:14px solid ${accent};border-bottom:2px solid ${accent};`:layout==='borderless'?`border:0;box-shadow:inset 0 0 0 1px ${accent}66;`:layout==='botanical'?`border:7px double ${accent};border-radius:28px 4px 28px 4px;`:layout==='art-deco'?`border:5px double ${accent};background:repeating-linear-gradient(135deg,${paper},${paper} 18px,${accent}0d 19px,${accent}0d 20px);`:layout==='monogram'?`border:2px solid ${accent};box-shadow:inset 0 0 0 8px ${accent}20;`:layout==='diagonal'?`border:0;background:linear-gradient(145deg,${accent}22 0 12%,${paper} 12% 85%,${accent}22 85%);`:layout==='gallery'?`border:1px solid ${accent};box-shadow:inset 0 0 0 5px ${accent}20;`:'';
+ return `--design-accent:${accent};--design-ink:${ink};border:${border};background:${background};${extra}`;
+}
+function extendLibrary(kind,target,prefix,label){
+ const arr=creationTemplates[kind]; const base=arr.length;
+ for(let i=base;i<target;i++){
+  const ix=i-base; const pal=premiumPalettes[ix%premiumPalettes.length][0]; const layout=premiumLayouts[Math.floor(ix/premiumPalettes.length)%premiumLayouts.length];
+  const num=String(i+1).padStart(3,'0'); arr.push([`${prefix}-${num}`,`${label} ${num} · ${pal}`,`Design ${layout} · Collection premium ${pal}`]);
+ }
+}
+extendLibrary('certificate',500,'cert-atlas','Certificat');
+extendLibrary('receipt',500,'receipt-atlas','Reçu');
+extendLibrary('letter',30,'letter-studio','Document professionnel');
+let creationKind='certificate' ,selectedTemplate='',lastCreated=null,logoData='',signatureData='',editingCreatedId=null,currentQrUrl='';
 const kindLabels={certificate:'CERTIFICAT',letter:'DOCUMENT PROFESSIONNEL',receipt:'REÇU'};
 const kindDefaults={
  certificate:{title:'Certificat de formation',body:'a suivi et satisfait aux exigences du programme de formation indiqué.'},
  letter:{title:'Lettre professionnelle',body:'Nous vous adressons cette correspondance pour les besoins de votre démarche professionnelle.'},
  receipt:{title:'Reçu de paiement',body:'Paiement reçu pour les biens ou services indiqués.'}
 };
-function miniPreview(kind,id){
- if(kind==='certificate')return `<div class="mini-paper ${id}"><div class="mini-head">CHRISPIN OFFICIAL</div><div class="mini-seal"></div><div class="mini-title">CERTIFICAT</div><div class="mini-lines short" style="margin:auto"></div><div class="mini-lines"></div><div class="mini-lines"></div><div class="mini-lines short"></div><div style="text-align:right;margin-top:13px">Signature</div></div>`;
- if(kind==='receipt')return `<div class="mini-paper receipt ${id}"><div class="mini-head" style="text-align:left">CHRISPIN OFFICIAL</div><div class="mini-title">REÇU DE PAIEMENT</div><div class="mini-row"><span>Référence</span><b>CHR-001</b></div><div class="mini-row"><span>Client</span><b>Nom</b></div><div class="mini-row"><span>Montant</span><b>00.00</b></div><div class="mini-row"><span>Mode</span><b>Mobile</b></div><div style="text-align:right;margin-top:12px;font-weight:bold">TOTAL</div></div>`;
- return `<div class="mini-paper ${id}"><div class="mini-head" style="text-align:left">CHRISPIN OFFICIAL</div><div style="margin-top:9px">Date : __________</div><div style="margin-top:8px">À l’attention de :</div><div class="mini-lines short"></div><div class="mini-title" style="text-align:left;font-size:7px">${id==='letter-youtube-style'?'LETTRE OFFICIELLE':'OBJET : CORRESPONDANCE'}</div><div class="mini-lines"></div><div class="mini-lines"></div><div class="mini-lines"></div><div style="margin-top:12px">Cordialement,</div><div style="margin-top:8px;font-weight:bold">Chrispin Official</div></div>`;
+function templateInlineStyle(kind,id){
+ const m=String(id||'').match(/(?:cert|receipt|letter)-(?:atlas|studio)-(\d+)/);
+ if(!m)return '';
+ const index=Math.max(0,Number(m[1])-1);
+ return generatedDesign(kind,index);
 }
-function renderTemplateChoices(){
- const grid=$('templateGrid');grid.innerHTML='';
- creationTemplates[creationKind].forEach(([id,name,desc])=>{
+function miniPreview(kind,id){
+ const generated=templateInlineStyle(kind,id),style=generated?` style="${generated}"`:'';
+ const title=kind==='certificate'?'CERTIFICAT':kind==='receipt'?'REÇU DE PAIEMENT':'DOCUMENT';
+ if(kind==='certificate')return `<div class="mini-paper ${id}"${style}><div class="mini-ornament"></div><div class="mini-head">CHRISPIN OFFICIAL</div><div class="mini-seal">✦</div><div class="mini-title">${title}</div><div class="mini-name">NOM DU BÉNÉFICIAIRE</div><div class="mini-lines short" style="margin:8px auto"></div><div class="mini-lines"></div><div class="mini-lines"></div><div class="mini-lines short"></div><div class="mini-sign">Chrispin Official</div></div>`;
+ if(kind==='receipt')return `<div class="mini-paper receipt ${id}"${style}><div class="mini-head" style="text-align:left">CHRISPIN OFFICIAL</div><div class="mini-title">${title}</div><div class="mini-row"><span>Référence</span><b>CHR-001</b></div><div class="mini-row"><span>Client</span><b>Nom</b></div><div class="mini-row"><span>Service</span><b>Prestation</b></div><div class="mini-row"><span>Montant</span><b>00.00</b></div><div class="mini-total">TOTAL PAYÉ</div></div>`;
+ return `<div class="mini-paper ${id}"${style}><div class="mini-head" style="text-align:left">CHRISPIN OFFICIAL</div><div style="margin-top:9px">Date : __________</div><div style="margin-top:8px">À l’attention de :</div><div class="mini-lines short"></div><div class="mini-title" style="text-align:left;font-size:7px">OBJET : CORRESPONDANCE</div><div class="mini-lines"></div><div class="mini-lines"></div><div class="mini-lines"></div><div class="mini-sign">Chrispin Official</div></div>`;
+}
+let templateVisibleCount=24;
+function renderTemplateChoices(reset=true){
+ const grid=$('templateGrid');if(!grid)return;
+ if(reset){templateVisibleCount=24;grid.innerHTML='';}
+ const q=($('templateSearch')?.value||'').trim().toLocaleLowerCase();
+ const all=creationTemplates[creationKind].filter(x=>!q||x.join(' ').toLocaleLowerCase().includes(q));
+ $('templateCount').textContent=`${all.length} modèles disponibles · ${creationKind==='certificate'?'500 certificats':creationKind==='receipt'?'500 reçus':'30 documents'}`;
+ const slice=all.slice(0,templateVisibleCount);grid.innerHTML='';
+ slice.forEach(([id,name,desc])=>{
   const b=document.createElement('button');b.type='button';b.className='template-card'+(id===selectedTemplate?' active':'');
   b.innerHTML=`<div class="template-thumb">${miniPreview(creationKind,id)}</div><b>${escapeHtml(name)}</b><small>${escapeHtml(desc)}</small>`;
   b.onclick=()=>{selectedTemplate=id;const meta=creationTemplates[creationKind].find(x=>x[0]===id);$('c_title').value=meta[1];document.querySelectorAll('.template-card').forEach(x=>x.classList.remove('active'));b.classList.add('active');$('templateEditor').classList.remove('hidden');$('printCreatedBtn').disabled=false;refreshCreatedPreview();$('templateEditor').scrollIntoView({behavior:'smooth',block:'start'});};
   grid.appendChild(b);
  });
+ const more=$('loadMoreTemplates');if(more)more.classList.toggle('hidden',all.length<=templateVisibleCount);
 }
+$('templateSearch')?.addEventListener('input',()=>renderTemplateChoices(true));
+$('loadMoreTemplates')?.addEventListener('click',()=>{templateVisibleCount+=24;renderTemplateChoices(false)});
+
 function field(id,label,placeholder='',wide=false,type='text'){
  return `<div class="${wide?'wide':''}"><label for="${id}">${label}</label>${type==='textarea'?`<textarea id="${id}" placeholder="${placeholder}"></textarea>`:`<input id="${id}" type="${type}" placeholder="${placeholder}" ${type==='number'?'min="0" step="0.01"':''}>`}</div>`;
 }
 function renderEditorFields(data={}){
- const common=`${field('c_number','Numéro du document','CHR-2026-001')}${field('c_recipient',creationKind==='receipt'?'Client / payeur':'Nom complet du destinataire','Nom complet')}${field('c_title','Titre du document','Titre professionnel')}${field('c_date','Date du document','',false,'date')}${field('c_org','Organisation / entreprise','Chrispin Official')}`;
+ const common=`<div class="wide language-choice"><label for="c_language">Langue du document à télécharger</label><select id="c_language"><option value="fr">🇫🇷 Français</option><option value="en">🇬🇧 English</option><option value="sw">🇹🇿 Kiswahili</option></select><small>Les titres et mentions standards seront adaptés à cette langue. Le texte personnel que vous saisissez reste dans sa langue d’origine.</small></div>${field('c_number','Numéro du document','CHR-2026-001')}${field('c_recipient',creationKind==='receipt'?'Client / payeur':'Nom complet du destinataire','Nom complet')}${field('c_title','Titre du document','Titre professionnel')}${field('c_date','Date du document','',false,'date')}${field('c_org','Organisation / entreprise','Chrispin Official')}<div><label for="c_expiry_choice">Durée de validité</label><select id="c_expiry_choice"><option value="never">N’expire jamais</option><option value="24h">24 heures</option><option value="2d">2 jours</option><option value="7d">7 jours</option><option value="30d">30 jours</option><option value="90d">3 mois</option><option value="custom">Date personnalisée</option></select></div><div id="c_expiry_custom_box" class="hidden"><label for="c_expiry_custom">Date d’expiration</label><input id="c_expiry_custom" type="datetime-local"></div>`;
  let specific='';
  if(creationKind==='certificate'){
   specific=field('c_course','Formation / programme','Ex. Formation informatique')+field('c_duration','Durée de formation','Ex. 3 mois')+field('c_grade','Résultat / mention','Ex. Réussi avec distinction')+field('c_body','Texte du certificat','Texte de reconnaissance...',true,'textarea');
@@ -170,38 +272,61 @@ function renderEditorFields(data={}){
  }else{
   specific=field('c_service','Service / article','Description du service')+field('c_amount','Montant total','0.00',false,'number')+`<div><label for="c_currency">Devise</label><select id="c_currency"><option>USD</option><option>TZS</option><option>UGX</option><option>EUR</option></select></div>`+field('c_paid','Montant payé','0.00',false,'number')+`<div><label for="c_payment">Mode de paiement</label><select id="c_payment"><option>Espèces</option><option>Mobile Money</option><option>Virement bancaire</option><option>Carte</option><option>Autre</option></select></div>`+field('c_notes','Notes complémentaires','Informations facultatives',true,'textarea');
  }
- $('editorFields').innerHTML=common+specific+`<div class="wide"><label for="c_logo">Logo de l’organisation (facultatif)</label><input id="c_logo" type="file" accept="image/png,image/jpeg,image/webp"><p class="template-note">Le logo fourni est conservé tel quel, sans recoloration. Il reste indépendant du logo du site.</p></div>`;
- const defaults={c_number:data.number||'',c_recipient:data.recipient||'',c_title:data.title||kindDefaults[creationKind].title,c_date:data.date||new Date().toISOString().slice(0,10),c_org:data.organization||'Chrispin Official',c_course:data.course||'',c_duration:data.duration||'',c_grade:data.grade||'',c_subject:data.subject||'',c_role:data.role||'',c_body:data.body||kindDefaults[creationKind].body,c_service:data.service||data.role||'',c_amount:data.amount||'',c_currency:data.currency||'USD',c_paid:data.paid||'',c_payment:data.payment||'Espèces',c_notes:data.notes||''};
+ $('editorFields').innerHTML=common+specific+`<div class="wide" style="border:1px solid #e5e2f1;border-radius:14px;padding:13px;margin-top:8px"><label for="c_logo_mode">Logo sur ce document</label><select id="c_logo_mode"><option value="none">Ne pas afficher de logo</option><option value="upload">Importer mon propre logo</option></select><div id="logoUploadOptions" class="hidden" style="margin-top:10px"><label for="c_logo">Choisir mon logo (PNG, JPG ou WEBP)</label><input id="c_logo" type="file" accept="image/png,image/jpeg,image/webp"><div class="editor-grid" style="margin-top:8px"><div><label for="c_logo_position">Position du logo</label><select id="c_logo_position"><option value="center">Centre</option><option value="left">Gauche</option><option value="right">Droite</option></select></div><div><label for="c_logo_width">Taille du logo</label><select id="c_logo_width"><option value="65">Petit</option><option value="95">Moyen</option><option value="125">Grand</option><option value="155">Très grand</option></select></div></div></div><p class="template-note">Le logo est facultatif. Il est conservé tel quel, sans recoloration, et ce choix concerne uniquement ce document.</p></div><div class="wide" style="border:1px solid #e5e2f1;border-radius:14px;padding:13px;margin-top:10px"><label for="c_signature">Signature manuscrite (image PNG transparente)</label><input id="c_signature" type="file" accept="image/png"><small class="template-note">Importe ta propre signature PNG. Aucune police de signature ne sera utilisée. Si tu ne fournis pas d’image, le nom et le titre resteront affichés sans fausse signature.</small><div id="signatureFileNote" class="template-note"></div></div></div>`;
+ signatureData=data.signature_image||'';const defaults={c_number:data.number||'',c_recipient:data.recipient||'',c_title:data.title||kindDefaults[creationKind].title,c_date:data.date||new Date().toISOString().slice(0,10),c_org:data.organization||'Chrispin Official',c_course:data.course||'',c_duration:data.duration||'',c_grade:data.grade||'',c_subject:data.subject||'',c_role:data.role||'',c_body:data.body||kindDefaults[creationKind].body,c_service:data.service||data.role||'',c_amount:data.amount||'',c_currency:data.currency||'USD',c_paid:data.paid||'',c_payment:data.payment||'Espèces',c_notes:data.notes||'',c_language:data.language||'fr',c_expiry_choice:data.expires_at?'custom':'never',c_expiry_custom:data.expires_at?new Date(data.expires_at).toISOString().slice(0,16):'',c_logo_mode:data.logo_mode||(data.logo_data?'upload':'none'),c_logo_position:data.logo_position||'center',c_logo_width:String(data.logo_width||95)};
  Object.entries(defaults).forEach(([id,value])=>{const el=$(id);if(el)el.value=value});
- ['c_number','c_recipient','c_title','c_date','c_org','c_course','c_duration','c_grade','c_subject','c_role','c_body','c_service','c_amount','c_currency','c_paid','c_payment','c_notes'].forEach(id=>{const el=$(id);if(el)el.addEventListener('input',refreshCreatedPreview)});
+ const syncLogoOptions=()=>{$('logoUploadOptions').classList.toggle('hidden',$('c_logo_mode').value!=='upload');refreshCreatedPreview()};
+ $('c_logo_mode').addEventListener('change',syncLogoOptions);
+ $('c_expiry_choice').addEventListener('change',()=>{$('c_expiry_custom_box').classList.toggle('hidden',$('c_expiry_choice').value!=='custom')});
+ $('c_expiry_custom_box').classList.toggle('hidden',$('c_expiry_choice').value!=='custom');
+ ['c_logo_position','c_logo_width'].forEach(id=>$(id).addEventListener('change',refreshCreatedPreview));
+ ['c_number','c_recipient','c_title','c_date','c_org','c_language','c_course','c_duration','c_grade','c_subject','c_role','c_body','c_service','c_amount','c_currency','c_paid','c_payment','c_notes'].forEach(id=>{const el=$(id);if(el)el.addEventListener('input',refreshCreatedPreview)});
  $('c_logo').addEventListener('change',()=>{const f=$('c_logo').files[0];if(!f){logoData='';refreshCreatedPreview();return}if(!/^image\/(png|jpeg|webp)$/.test(f.type)||f.size>2*1024*1024){msg($('createdMsg'),'Logo invalide : JPG, PNG ou WEBP, maximum 2 Mo.');$('c_logo').value='';return}const reader=new FileReader();reader.onload=()=>{logoData=reader.result;refreshCreatedPreview()};reader.readAsDataURL(f)});
+ $('c_signature').addEventListener('change',()=>{const f=$('c_signature').files[0];if(!f){signatureData='';$('signatureFileNote').textContent='Aucune image de signature';refreshCreatedPreview();return}if(f.type!=='image/png'||f.size>1024*1024){msg($('createdMsg'),'La signature doit être un PNG transparent de 1 Mo maximum.');$('c_signature').value='';return}const reader=new FileReader();reader.onload=()=>{const img=new Image();img.onload=()=>{try{const canvas=document.createElement('canvas');canvas.width=img.naturalWidth;canvas.height=img.naturalHeight;const ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.drawImage(img,0,0);const pixels=ctx.getImageData(0,0,canvas.width,canvas.height).data;let transparent=false;for(let i=3;i<pixels.length;i+=4){if(pixels[i]<250){transparent=true;break}}if(!transparent){signatureData='';$('c_signature').value='';$('signatureFileNote').textContent='Image refusée : le fond doit être transparent.';msg($('createdMsg'),'Utilisez une signature PNG avec fond transparent.');refreshCreatedPreview();return}signatureData=reader.result;$('signatureFileNote').textContent='Signature PNG transparente chargée.';refreshCreatedPreview()}catch(e){msg($('createdMsg'),'Impossible de vérifier la transparence de cette image PNG.');}};img.src=reader.result};reader.readAsDataURL(f)});
+ $('signatureFileNote').textContent=signatureData?'Signature PNG enregistrée pour ce document.':'Aucune image de signature';
+ syncLogoOptions();
 }
 function getCreatedData(){
  const val=id=>$(id)?.value?.trim()||'';
- const d={number:val('c_number'),recipient:val('c_recipient'),title:val('c_title')||kindDefaults[creationKind].title,date:val('c_date')||new Date().toISOString().slice(0,10),organization:val('c_org')||'Chrispin Official',kind:creationKind,template_id:selectedTemplate,signature:'Chrispin Official',logo_data:logoData||null};
+ const expiryChoice=val('c_expiry_choice')||'never';let expires_at=null;
+ if(expiryChoice==='custom'){const raw=val('c_expiry_custom');if(!raw)throw Error('Choisissez une date d’expiration.');const dt=new Date(raw);if(Number.isNaN(dt.getTime())||dt<=new Date())throw Error('La date d’expiration doit être dans le futur.');expires_at=dt.toISOString()}
+ else if(expiryChoice!=='never'){const hours={'24h':24,'2d':48,'7d':168,'30d':720,'90d':2160}[expiryChoice];expires_at=new Date(Date.now()+hours*3600000).toISOString()}
+ const d={number:val('c_number'),recipient:val('c_recipient'),title:val('c_title')||kindDefaults[creationKind].title,date:val('c_date')||new Date().toISOString().slice(0,10),organization:val('c_org')||'Chrispin Official',kind:creationKind,template_id:selectedTemplate,language:val('c_language')||'fr',expires_at,signature:'Chrispin Official',signature_image:signatureData||null,logo_mode:val('c_logo_mode')||'none',logo_position:val('c_logo_position')||'center',logo_width:Number(val('c_logo_width')||95),logo_data:(val('c_logo_mode')==='upload'?logoData||null:null)};
  if(creationKind==='certificate')Object.assign(d,{course:val('c_course'),duration:val('c_duration'),grade:val('c_grade'),body:val('c_body')});
  if(creationKind==='letter')Object.assign(d,{subject:val('c_subject'),role:val('c_role'),body:val('c_body')});
  if(creationKind==='receipt')Object.assign(d,{service:val('c_service'),role:val('c_service'),amount:val('c_amount'),currency:val('c_currency'),paid:val('c_paid'),payment:val('c_payment'),notes:val('c_notes')});
  return d;
 }
 function dateLabel(v){try{return new Date(v+'T12:00:00').toLocaleDateString(lang==='fr'?'fr-FR':lang==='sw'?'sw-TZ':'en-GB',{dateStyle:'long'})}catch(e){return v}}
+function docWords(language){
+ const words={
+  fr:{certificate:'CERTIFICAT',receipt:'REÇU DE PAIEMENT',letter:'DOCUMENT PROFESSIONNEL',certIntro:'Le présent document certifie que',course:'Formation',duration:'Durée',grade:'Résultat / mention',made:'Fait le',client:'Client / payeur',service:'Service / article',total:'Montant total',paid:'Montant payé',balance:'Solde restant',payment:'Mode de paiement',received:'TOTAL REÇU',receivedBy:'Reçu par',signature:'Signature autorisée',reference:'Référence',date:'Date',to:'À l’attention de',regards:'Cordialement,',scan:'Scanner pour vérifier ce document',footer:'Vérification officielle par QR'},
+  en:{certificate:'CERTIFICATE',receipt:'PAYMENT RECEIPT',letter:'PROFESSIONAL DOCUMENT',certIntro:'This document certifies that',course:'Course / programme',duration:'Duration',grade:'Result / distinction',made:'Issued on',client:'Client / payer',service:'Service / item',total:'Total amount',paid:'Amount paid',balance:'Remaining balance',payment:'Payment method',received:'TOTAL RECEIVED',receivedBy:'Received by',signature:'Authorized signature',reference:'Reference',date:'Date',to:'To the attention of',regards:'Sincerely,',scan:'Scan to verify this document',footer:'Official QR verification'},
+  sw:{certificate:'CHETI CHA UTHIBITISHO',receipt:'RISITI YA MALIPO',letter:'HATI RASMI',certIntro:'Hati hii inathibitisha kwamba',course:'Kozi / programu',duration:'Muda',grade:'Matokeo / daraja',made:'Imetolewa tarehe',client:'Mteja / mlipaji',service:'Huduma / bidhaa',total:'Jumla ya kiasi',paid:'Kiasi kilicholipwa',balance:'Salio lililobaki',payment:'Njia ya malipo',received:'JUMLA ILIYOPOKELEWA',receivedBy:'Imepokelewa na',signature:'Sahihi iliyoidhinishwa',reference:'Nambari ya kumbukumbu',date:'Tarehe',to:'Kwa',regards:'Wako kwa dhati,',scan:'Changanua kuthibitisha hati hii',footer:'Uthibitishaji rasmi kwa QR'}
+ };return words[language]||words.fr;
+}
 function renderDocumentMarkup(d,qrUrl=''){
- const isReceipt=d.kind==='receipt',isCert=d.kind==='certificate',cls=isReceipt?'receipt-style':isCert?'certificate-style':'letter-style';
- const title=(d.title||kindLabels[d.kind]||'DOCUMENT').toUpperCase(),logo=d.logo_data||'';
+ const langCode=d.language||'fr',w=docWords(langCode),isReceipt=d.kind==='receipt',isCert=d.kind==='certificate';
+ const cls=isReceipt?'receipt-style':isCert?'certificate-style':'letter-style';
+ const design='design-'+String(d.template_id||'').replace(/[^a-z0-9_-]/gi,'');
+ const title=(d.title||kindDefaults[d.kind]?.title||'DOCUMENT').toUpperCase(),logo=(d.logo_mode==='upload'||(!d.logo_mode&&d.logo_data))?(d.logo_data||''):'';
+ const logoAlign=d.logo_position==='left'?'flex-start':d.logo_position==='right'?'flex-end':'center',logoWidth=Math.max(55,Math.min(180,Number(d.logo_width)||95));
+ const number=escapeHtml(d.number||'—'),recipient=escapeHtml(d.recipient||'—'),org=escapeHtml(d.organization||'Chrispin Official');
  let content='';
  if(isReceipt){
   const amount=Number(d.amount||0),paid=Number(d.paid||0),balance=Math.max(0,amount-paid),currency=escapeHtml(d.currency||'USD');
-  content=`<table class="receipt-table"><tr><td>Client / payeur</td><td><b>${escapeHtml(d.recipient||'—')}</b></td></tr><tr><td>Service / article</td><td>${escapeHtml(d.service||d.role||'—')}</td></tr><tr><td>Montant total</td><td><b>${amount.toLocaleString('fr-FR')} ${currency}</b></td></tr><tr><td>Montant payé</td><td>${paid.toLocaleString('fr-FR')} ${currency}</td></tr><tr><td>Solde restant</td><td>${balance.toLocaleString('fr-FR')} ${currency}</td></tr><tr><td>Mode de paiement</td><td>${escapeHtml(d.payment||'—')}</td></tr></table><div class="receipt-total">TOTAL REÇU : ${paid.toLocaleString('fr-FR')} ${currency}</div>${d.notes?`<div class="doc-body">${escapeHtml(d.notes)}</div>`:''}`;
+  content=`<table class="receipt-table"><tr><td>${w.client}</td><td><b>${recipient}</b></td></tr><tr><td>${w.service}</td><td>${escapeHtml(d.service||d.role||'—')}</td></tr><tr><td>${w.total}</td><td><b>${amount.toLocaleString(langCode==='fr'?'fr-FR':'en-US')} ${currency}</b></td></tr><tr><td>${w.paid}</td><td>${paid.toLocaleString(langCode==='fr'?'fr-FR':'en-US')} ${currency}</td></tr><tr><td>${w.balance}</td><td>${balance.toLocaleString(langCode==='fr'?'fr-FR':'en-US')} ${currency}</td></tr><tr><td>${w.payment}</td><td>${escapeHtml(d.payment||'—')}</td></tr></table><div class="receipt-total">${w.received} : ${paid.toLocaleString(langCode==='fr'?'fr-FR':'en-US')} ${currency}</div>${d.notes?`<div class="doc-body">${escapeHtml(d.notes)}</div>`:''}`;
  }else if(isCert){
-  content=`<div style="text-align:center;font-size:15px;margin:25px 0 14px">Le présent document certifie que</div><div style="text-align:center;font:700 25px Georgia,serif;margin:12px 0 24px">${escapeHtml(d.recipient||'Nom du bénéficiaire')}</div><div class="doc-body">${d.course?`Formation : ${escapeHtml(d.course)}\\n`:''}${d.duration?`Durée : ${escapeHtml(d.duration)}\\n`:''}${escapeHtml(d.body||kindDefaults.certificate.body)}${d.grade?`\\nRésultat : ${escapeHtml(d.grade)}`:''}</div><div style="text-align:center;margin-top:25px;font-size:13px">Fait le ${escapeHtml(dateLabel(d.date))}</div>`;
+  content=`<div class="cert-intro">${w.certIntro}</div><div class="cert-recipient">${recipient}</div><div class="doc-body">${d.course?`<p><b>${w.course} :</b> ${escapeHtml(d.course)}</p>`:''}${d.duration?`<p><b>${w.duration} :</b> ${escapeHtml(d.duration)}</p>`:''}<p>${escapeHtml(d.body||kindDefaults.certificate.body)}</p>${d.grade?`<p><b>${w.grade} :</b> ${escapeHtml(d.grade)}</p>`:''}</div><div class="cert-issued">${w.made} ${escapeHtml(dateLabel(d.date))}</div>`;
  }else{
-  content=`<div class="doc-meta">${escapeHtml(d.organization||'Chrispin Official')}<br>Référence : ${escapeHtml(d.number||'—')}<br>Date : ${escapeHtml(dateLabel(d.date))}</div><div style="margin:18px 0;font-size:13px">À l’attention de : <b>${escapeHtml(d.recipient||'Destinataire')}</b></div><h3>${escapeHtml(d.subject||title)}</h3><div class="doc-body">${escapeHtml(d.body||kindDefaults.letter.body)}</div><div style="margin-top:25px;font-size:13px">Veuillez agréer nos salutations distinguées.</div>`;
+  content=`<div class="doc-meta">${org}<br>${w.reference} : ${number}<br>${w.date} : ${escapeHtml(dateLabel(d.date))}</div><div class="letter-to">${w.to} : <b>${recipient}</b></div><h3>${escapeHtml(d.subject||title)}</h3><div class="doc-body">${escapeHtml(d.body||kindDefaults.letter.body)}</div><div class="letter-regards">${w.regards}</div>`;
  }
- const qr=qrUrl?`<div style="margin-top:18px;display:flex;align-items:center;gap:12px"><img class="doc-qr" src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&margin=2&data=${encodeURIComponent(qrUrl)}" alt="QR de vérification"><span style="font:10px Arial,sans-serif;color:#555">Scanner pour vérifier ce document</span></div>`:'';
- return `<div class="document-preview ${cls}" data-template="${escapeHtml(d.template_id||'')}"><div class="doc-top">${logo?`<img src="${logo}" alt="Logo" style="max-width:95px;max-height:65px;object-fit:contain;display:block;${isReceipt||!isCert?'margin:0 0 10px':'margin:0 auto 10px'}">`:''}<div class="doc-brand">${escapeHtml(d.organization||'Chrispin Official')}</div>${isCert?'<div style="font-size:11px;letter-spacing:2px;margin-top:5px">DOCUMENT DE RECONNAISSANCE</div>':''}</div>${isReceipt||isCert?`<div class="doc-meta">Référence : ${escapeHtml(d.number||'À attribuer')} · Date : ${escapeHtml(dateLabel(d.date))}</div>`:''}<h3>${escapeHtml(title)}</h3>${content}<div class="doc-sign"><div style="font-size:11px;margin-bottom:8px">${isReceipt?'Reçu par :':'Signature autorisée'}</div><div class="signature">Chrispin Official</div><div style="font-size:11px;margin-top:5px">Direction</div></div>${qr}<div class="doc-foot">${escapeHtml(d.organization||'Chrispin Official')} · Référence ${escapeHtml(d.number||'en attente')} · Vérification officielle par QR</div></div>`;
+ const qr=qrUrl?`<div class="doc-qr-wrap"><img class="doc-qr" src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&margin=2&data=${encodeURIComponent(qrUrl)}" alt="QR"><span>${w.scan}</span></div>`:'';
+ const signLabel=isReceipt?w.receivedBy:w.signature;
+ return `<div class="document-preview ${cls} ${escapeHtml(d.template_id||'')} ${design}" style="${templateInlineStyle(d.kind,d.template_id)}" data-template="${escapeHtml(d.template_id||'')}" lang="${langCode}"><div class="design-corner corner-a"></div><div class="design-corner corner-b"></div><div class="doc-top">${logo?`<div class="document-logo-wrap" style="display:flex;justify-content:${logoAlign};width:100%"><img src="${logo}" alt="Logo" class="document-logo" style="width:${logoWidth}px;max-width:100%;max-height:100px;object-fit:contain;margin:0 0 10px"></div>`:''}<div class="doc-brand">${org}</div>${isCert?'<div class="cert-kicker">OFFICIAL RECOGNITION</div>':''}</div>${isReceipt||isCert?`<div class="doc-meta">${w.reference} : ${number} · ${w.date} : ${escapeHtml(dateLabel(d.date))}</div>`:''}<h3>${escapeHtml(title)}</h3>${content}<div class="doc-sign"><div class="sign-label">${signLabel}</div>${d.signature_image?`<img class="signature-image" src="${d.signature_image}" alt="Signature manuscrite">`:''}<div class="sign-role"><b>Chrispin Official</b><br>Direction</div></div>${qr}<div class="doc-foot">${org} · ${w.reference} ${number} · ${w.footer}</div></div>`;
 }
 function refreshCreatedPreview(qrUrl=''){
- const d=getCreatedData();const node=$('createdPreview');if(!node)return;
+ let d;try{d=getCreatedData()}catch(e){msg($('createdMsg'),e.message);return}const node=$('createdPreview');if(!node)return;
  node.outerHTML=renderDocumentMarkup(d,qrUrl).replace('<div class="document-preview','<div id="createdPreview" class="document-preview');
 }
 function makeCreatedVerifyUrl(token){return location.origin+location.pathname+'?created_verify='+encodeURIComponent(token)}
@@ -221,28 +346,28 @@ $('previewCreatedBtn').onclick=()=>refreshCreatedPreview();
 $('printCreatedBtn').onclick=()=>{if(!selectedTemplate){alert('Choisissez d’abord un modèle.');return}refreshCreatedPreview(currentQrUrl);window.print()};
 $('openCreatedQrBtn').onclick=()=>{if(currentQrUrl)showCreatedQr(currentQrUrl)};
 document.querySelectorAll('#creationTypePicker [data-kind]').forEach(b=>b.addEventListener('click',()=>{
- creationKind=b.dataset.kind;selectedTemplate='';editingCreatedId=null;lastCreated=null;logoData='';currentQrUrl='';
+ creationKind=b.dataset.kind;selectedTemplate='';editingCreatedId=null;lastCreated=null;logoData='';signatureData='';currentQrUrl='';
  document.querySelectorAll('#creationTypePicker [data-kind]').forEach(x=>x.classList.toggle('active',x===b));
  $('templateEditor').classList.add('hidden');$('printCreatedBtn').disabled=true;$('openCreatedQrBtn').disabled=true;
  $('saveCreatedBtn').textContent='Enregistrer dans Supabase';$('createdMsg').innerHTML='';
  renderEditorFields();renderTemplateChoices();$('templateGrid').scrollIntoView({behavior:'smooth',block:'nearest'});
 }));
 function startNewCreatedDocument(){
- editingCreatedId=null;selectedTemplate='';lastCreated=null;logoData='';currentQrUrl='';
+ editingCreatedId=null;selectedTemplate='';lastCreated=null;logoData='';signatureData='';currentQrUrl='';
  $('saveCreatedBtn').textContent='Enregistrer dans Supabase';$('templateEditor').classList.add('hidden');$('createdMsg').innerHTML='';
  renderTemplateChoices();$('creationCenter').scrollIntoView({behavior:'smooth',block:'start'});
 }
 function editCreatedDocument(d){
  const data=d.document_data||{};creationKind=data.kind||d.document_type||'letter';selectedTemplate=data.template_id||d.template_id||'';
- editingCreatedId=d.id;lastCreated=d;logoData=data.logo_data||'';
+ editingCreatedId=d.id;lastCreated=d;logoData=data.logo_data||'';signatureData=data.signature_image||'';
  document.querySelectorAll('#creationTypePicker [data-kind]').forEach(b=>b.classList.toggle('active',b.dataset.kind===creationKind));
- renderTemplateChoices();$('templateEditor').classList.remove('hidden');renderEditorFields({...data,number:d.document_number,title:d.document_title,recipient:d.recipient_name,template_id:selectedTemplate});
+ renderTemplateChoices();$('templateEditor').classList.remove('hidden');renderEditorFields({...data,number:d.document_number,title:d.document_title,recipient:d.recipient_name,template_id:selectedTemplate,expires_at:data.expires_at||d.expires_at});
  $('saveCreatedBtn').textContent='Enregistrer les modifications';$('printCreatedBtn').disabled=false;$('openCreatedQrBtn').disabled=!d.verification_token;
  currentQrUrl=d.verification_token?makeCreatedVerifyUrl(d.verification_token):'';
  refreshCreatedPreview(currentQrUrl);$('creationCenter').scrollIntoView({behavior:'smooth',block:'start'});
 }
 async function saveCreatedDocument(){
- const d=getCreatedData();
+ let d;try{d=getCreatedData()}catch(e){msg($('createdMsg'),e.message);return}
  if(!selectedTemplate){msg($('createdMsg'),'Choisissez d’abord un modèle.');return}
  if(!d.recipient||!d.title){msg($('createdMsg'),'Renseignez au minimum le destinataire et le titre.');return}
  if(creationKind==='certificate'&&!d.course){msg($('createdMsg'),'Indiquez la formation ou le programme.');return}
@@ -250,7 +375,7 @@ async function saveCreatedDocument(){
  if(creationKind==='receipt'&&(!d.amount||!d.paid||!d.service)){msg($('createdMsg'),'Renseignez le service, le montant total et le montant payé.');return}
  if(!d.number)d.number='CHR-'+new Date().getFullYear()+'-'+Date.now().toString().slice(-6);
  $('c_number').value=d.number;
- const payload={document_number:d.number,document_type:d.kind,document_title:d.title,recipient_name:d.recipient,template_id:d.template_id,document_data:d,signature:'Chrispin Official'};
+ const payload={document_number:d.number,document_type:d.kind,document_title:d.title,recipient_name:d.recipient,template_id:d.template_id,document_data:d,signature:'Chrispin Official',expires_at:d.expires_at};
  let result;
  if(editingCreatedId){
   result=await sb.from('created_documents').update(payload).eq('id',editingCreatedId).select('*').single();
@@ -290,7 +415,7 @@ async function loadCreatedDocuments(){
 }
 function mappedSavedDocument(d){
  const data=d.document_data||{};
- return {...data,kind:data.kind||d.document_type,title:data.title||d.document_title,recipient:data.recipient||d.recipient_name,number:data.number||d.document_number,template_id:data.template_id||d.template_id,organization:data.organization||'Chrispin Official',signature:'Chrispin Official'};
+ return {...data,kind:data.kind||d.document_type,title:data.title||d.document_title,recipient:data.recipient||d.recipient_name,number:data.number||d.document_number,template_id:data.template_id||d.template_id,expires_at:data.expires_at||d.expires_at,organization:data.organization||'Chrispin Official',signature:'Chrispin Official'};
 }
 function previewSavedDocument(d){
  const mapped=mappedSavedDocument(d),url=d.verification_token?makeCreatedVerifyUrl(d.verification_token):'';

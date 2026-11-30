@@ -4,6 +4,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chrispin Officiel — Vérification de documents</title>
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Alex+Brush&family=Arimo:wght@400;500;600;700&family=Barlow+Condensed:wght@400;500;600;700&family=Cinzel:wght@400;500;600;700;800&family=Comfortaa:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Courier+Prime:wght@400;700&family=Crimson+Pro:wght@400;500;600;700&family=Dancing+Script:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=EB+Garamond:wght@400;500;600;700&family=Fira+Sans:wght@400;500;600;700&family=Great+Vibes&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Josefin+Sans:wght@400;500;600;700&family=Lato:wght@400;700;900&family=Libre+Baskerville:wght@400;700&family=Lora:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Merriweather:wght@400;700;900&family=Montserrat:wght@400;500;600;700;800&family=Nunito+Sans:wght@400;600;700;800&family=Open+Sans:wght@400;600;700;800&family=Oswald:wght@400;500;600;700&family=Pacifico&family=Parisienne&family=Playfair+Display:wght@400;500;600;700;800&family=Playfair+Display+SC:wght@400;700&family=Poppins:wght@400;500;600;700;800&family=Prata&family=Roboto:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@400;500;600;700&family=Spectral:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Unna:wght@400;700&display=swap');
+
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Allura&display=swap');
 :root{--sky:#75d5ff;--mauve:#b99aff;--purple:#8964e8;--ink:#25233a;--muted:#77758e;--green:#159b69;--red:#d84c70;--line:#e9e7f5;--glass:rgba(255,255,255,.86)}*{box-sizing:border-box}html{min-height:100%;background:#f7f8ff}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 8% 4%,rgba(117,213,255,.28),transparent 34%),radial-gradient(ellipse at 92% 12%,rgba(185,154,255,.28),transparent 35%),linear-gradient(145deg,#fbfdff,#f5f3ff 52%,#f9fbff);min-height:100vh}header{position:relative;overflow:hidden;padding:35px 20px 42px;background:linear-gradient(118deg,#a9e9ff,#b9c9ff 48%,#d6b5f4);color:#27243d;border-bottom:1px solid #ffffffcc}header .inner,main{max-width:940px;margin:auto;position:relative;z-index:1}header .inner{text-align:center}h1{margin:0;font-size:clamp(1.8rem,5vw,2.65rem);font-weight:900;letter-spacing:-.055em;background:linear-gradient(95deg,#318fc9,#7772dc 48%,#a35fbd);-webkit-background-clip:text;background-clip:text;color:transparent}header p{margin:10px 0 0;color:#575273;font-weight:600}.header-tools{display:flex;justify-content:center;align-items:center;gap:9px;flex-wrap:wrap;margin-top:16px}.header-tools select{width:auto;min-width:145px;margin:0;padding:9px 11px;background:#ffffffd9}.clock-box{font-size:.78rem;font-weight:700;color:#4c4b72;background:#ffffffb8;padding:8px 12px;border-radius:12px;line-height:1.6}main{padding:26px 18px 112px}.card{background:var(--glass);backdrop-filter:blur(16px);border:1px solid #fffffff2;border-radius:23px;padding:23px;margin:17px 0;box-shadow:0 14px 40px #6f66ae1a,0 2px 8px #5797c210}h2{font-size:1.22rem;font-weight:800;margin:0 0 15px;background:linear-gradient(95deg,#48acd8,#8875df 58%,#ad72c5);-webkit-background-clip:text;background-clip:text;color:transparent}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.row>*{flex:1;min-width:160px}label{display:block;font-weight:700;font-size:.88rem;margin:13px 0 6px;color:#514d70}input,select,button,textarea{font:inherit;padding:13px 14px;border-radius:13px;border:1px solid #e1e3f2;width:100%;outline:none}input,select,textarea{background:#ffffffe6;color:var(--ink)}textarea{min-height:75px;resize:vertical}button{background:linear-gradient(105deg,#72d6f5,#9da9f5 52%,#bd91e8);color:#252744;border:0;font-weight:800;cursor:pointer;margin-top:12px;box-shadow:0 8px 18px #7e91e133}button.secondary{background:linear-gradient(105deg,#e1f7ff,#eee8ff);color:#5d5b91;border:1px solid #e4e2f5;box-shadow:none}button.danger{background:linear-gradient(105deg,#f7b8cf,#e98aa8);color:#65263f}.muted{color:var(--muted);font-size:.9rem}.hidden{display:none!important}.msg{padding:13px 15px;border-radius:14px;background:#edf7ff;margin:11px 0;overflow-wrap:anywhere}.msg.good{background:#e8f9f1;color:#126c4c}.msg.bad{background:#fff0f4;color:#9c3153}.doc{border:1px solid var(--line);background:#ffffffb8;padding:14px;border-radius:15px;margin:11px 0;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.doc strong{display:block;color:#57549a}.doc small{color:var(--muted)}.doc-actions{display:flex;gap:7px;flex-wrap:wrap}.doc-actions button{width:auto;margin:0;padding:9px 12px}.qr{text-align:center}.qr img{display:block;width:220px;height:220px;max-width:100%;margin:14px auto;background:#fff;border-radius:12px;padding:8px}.verify{font-size:1.02rem}.valid{color:var(--green);font-weight:800}.invalid{color:var(--red);font-weight:800}.badge-verified{display:inline-flex;vertical-align:middle;margin-left:7px;width:21px;height:21px;align-items:center;justify-content:center;background:#1877f2;color:white;clip-path:polygon(50% 0%,61% 8%,76% 5%,84% 18%,98% 27%,94% 43%,100% 56%,91% 68%,91% 83%,75% 87%,65% 100%,50% 93%,35% 100%,25% 87%,9% 83%,9% 68%,0 56%,6% 43%,2% 27%,16% 18%,24% 5%,39% 8%);font-size:13px;font-weight:900}.profile-line{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.profile-pic{width:66px;height:66px;border-radius:50%;object-fit:cover;border:3px solid #a9e9ff;background:#edf7ff}.social-dock{position:fixed;z-index:20;right:18px;bottom:18px;display:flex;flex-direction:column;gap:10px;align-items:flex-end}.social-dock a{padding:12px 17px;border-radius:999px;text-decoration:none;font-size:.86rem;font-weight:800;box-shadow:0 9px 24px #43477d2e}.channel-link{background:linear-gradient(105deg,#a9eaff,#c4b5ff);color:#35345f}.support-link{background:#20c76a;color:white}.countdown{margin:16px 0;padding:16px;border-radius:16px;background:#e9f9f1;border:1px solid #cceedd;text-align:center}.countdown.expired{background:#fff0f4;border-color:#ffd2df}.countdown-label{font-weight:800;margin-bottom:9px}.countdown-value{font-size:clamp(1.15rem,4.5vw,1.65rem);font-weight:900;letter-spacing:.02em;color:var(--green);font-variant-numeric:tabular-nums}.countdown.expired .countdown-value,.countdown.expired .countdown-label{color:var(--red)}.time-details{font-size:.86rem;line-height:1.65;margin-top:9px;color:#5e5b79}footer{text-align:center;color:var(--muted);padding:26px 18px 105px;font-size:.85rem}
 
@@ -75,6 +77,14 @@
 
 /* Bibliothèque de designs premium — chaque carte a une vraie identité visuelle */
 .document-preview{overflow:hidden;isolation:isolate}
+.document-preview .doc-top{text-align:var(--doc-header-align,inherit)}
+.document-preview h3{text-align:var(--doc-title-align,inherit)}
+.document-preview .cert-recipient,.document-preview .cert-intro,.document-preview .cert-issued{text-align:var(--doc-recipient-align,center)}
+.document-preview .doc-body{text-align:var(--doc-body-align,inherit)}
+.document-preview h3,.document-preview .doc-brand,.document-preview .doc-meta,
+.document-preview .doc-body,.document-preview .receipt-table,
+.document-preview .receipt-total,.document-preview .doc-foot{font-family:var(--model-font,Arial,sans-serif)!important}
+
 .document-preview .document-logo{max-width:105px;max-height:70px;object-fit:contain;display:block;margin:0 auto 10px}
 .document-preview .cert-kicker{font:700 10px Inter,sans-serif;letter-spacing:3px;margin-top:8px;color:var(--design-accent,#9b7b3e)}
 .document-preview .cert-intro{text-align:center;font:16px/1.6 Georgia,serif;margin:24px 0 12px}
@@ -140,9 +150,24 @@
 .document-preview.is-landscape .doc-sign{margin-top:8px}
 .document-preview.is-landscape .doc-qr-wrap{margin-top:6px}
 .document-preview.is-landscape .doc-foot{margin-top:6px;padding-top:5px}
-.document-preview.is-portrait{display:flex;flex-direction:column;justify-content:space-between;}
+.document-preview.is-portrait{display:flex;flex-direction:column;justify-content:space-between;align-items:stretch;}
+/* FIX RENDU : les enfants du document ne doivent jamais être écrasés par le flex de la page */
+.document-preview.is-portrait>:not(.guilloche-layer):not(.design-corner),
+.document-preview.is-landscape>:not(.guilloche-layer):not(.design-corner){flex:0 0 auto;min-width:0;}
+.document-preview.is-portrait .doc-meta,.document-preview.is-landscape .doc-meta{line-height:1.45;}
+.document-preview.is-portrait .receipt-table,.document-preview.is-landscape .receipt-table{flex:0 0 auto;}
+.document-preview.is-portrait .doc-body,.document-preview.is-landscape .doc-body{min-height:0;overflow-wrap:anywhere;}
+
 #publicDocumentPreview .document-preview{max-width:100%;margin:0 auto;}
 @media(max-width:650px){#publicDocumentPreview .document-preview{font-size:12px!important}}
+
+/* Typographie par rôle : les styles de chaque famille de modèles pilotent les quatre niveaux. */
+.document-preview .doc-brand{font-family:var(--model-brand-font,Inter,sans-serif)!important}
+.document-preview h3{font-family:var(--model-title-font,Georgia,serif)!important}
+.document-preview .cert-recipient{font-family:var(--model-recipient-font,'Great Vibes',cursive)!important}
+.document-preview .doc-body,.document-preview .doc-meta,.document-preview .receipt-table,.document-preview .receipt-total,.document-preview .doc-foot{font-family:var(--model-font,Arial,sans-serif)!important}
+.document-preview.receipt-thermal{--model-font:'Courier Prime',monospace;--model-title-font:'Courier Prime',monospace;--model-brand-font:'Courier Prime',monospace}
+.document-preview.letter-style.letter-youtube-style{--model-font:Arial,sans-serif;--model-title-font:Arial,sans-serif;--model-brand-font:Arial,sans-serif}
 </style>
 
 </head>
@@ -254,7 +279,12 @@ function generatedDesign(kind,index){
  let border=['double','ornate','certificate'].includes(layout)?`5px double ${accent}`:['frame','classic','seal','medallion'].includes(layout)?`3px solid ${accent}`:['side','ribbon'].includes(layout)?`0 0 0 0 transparent`:`1px solid ${accent}66`;
  let background= n%4===0?`linear-gradient(135deg,${paper},#ffffff)`:`${paper}`;
  let extra=layout==='side'?`border-left:12px solid ${accent};`:layout==='corner'?`border-top:8px solid ${accent};`:layout==='geometric'?`background:linear-gradient(135deg,${paper} 0 82%,${accent}22 82%);`:layout==='split'?`background:linear-gradient(90deg,${accent}12 0 18%,${paper} 18%);`:layout==='ribbon'?`border-top:14px solid ${accent};`:layout==='arch'?`border-radius:42px 42px 4px 4px;border:2px solid ${accent};`:layout==='line'?`border-top:1px solid ${accent};border-bottom:1px solid ${accent};`:layout==='editorial'?`border-left:3px solid ${accent};border-bottom:3px solid ${accent};`:layout==='asymmetric'?`border:0;border-right:14px solid ${accent};border-bottom:2px solid ${accent};`:layout==='borderless'?`border:0;box-shadow:inset 0 0 0 1px ${accent}66;`:layout==='botanical'?`border:7px double ${accent};border-radius:28px 4px 28px 4px;`:layout==='art-deco'?`border:5px double ${accent};background:repeating-linear-gradient(135deg,${paper},${paper} 18px,${accent}0d 19px,${accent}0d 20px);`:layout==='monogram'?`border:2px solid ${accent};box-shadow:inset 0 0 0 8px ${accent}20;`:layout==='diagonal'?`border:0;background:linear-gradient(145deg,${accent}22 0 12%,${paper} 12% 85%,${accent}22 85%);`:layout==='gallery'?`border:1px solid ${accent};box-shadow:inset 0 0 0 5px ${accent}20;`:'';
- return `--design-accent:${accent};--design-ink:${ink};border:${border};background:${background};${extra}`;
+ const leftLayouts=['side','split','editorial','asymmetric','line','minimal'];
+ const rightLayouts=['corner','diagonal'];
+ const align=leftLayouts.includes(layout)?'left':rightLayouts.includes(layout)?'right':'center';
+ const recipientAlign=['seal','laurel','medallion','arch','botanical','certificate','ornate'].includes(layout)?'center':align;
+ const bodyAlign=kind==='receipt'?'left':(layout==='editorial'||layout==='side'||layout==='split'?'left':'center');
+ return `--design-accent:${accent};--design-ink:${ink};--doc-header-align:${align};--doc-title-align:${align};--doc-recipient-align:${recipientAlign};--doc-body-align:${bodyAlign};border:${border};background:${background};${extra}`;
 }
 function extendLibrary(kind,target,prefix,label){
  const arr=creationTemplates[kind]; const base=arr.length;
@@ -358,9 +388,60 @@ function docWords(language){
 
 
 
-const fontFamilies=["Georgia,serif","Arial,Helvetica,sans-serif","'Palatino Linotype',Palatino,serif","'Trebuchet MS',sans-serif","'Times New Roman',serif","'Courier New',monospace","Inter, sans-serif","Verdana,sans-serif"];
-function modelIndex(id){const m=String(id||'').match(/(\d+)$/);return m?Math.max(0,Number(m[1])-1):Math.max(0,creationTemplates[creationKind]?.findIndex(x=>x[0]===id)||0)}
-function modelFont(id){return fontFamilies[modelIndex(id)%fontFamilies.length]}
+// Profils typographiques éditoriaux : chaque modèle reçoit une combinaison cohérente
+// (titre, bénéficiaire, texte, marque), stable entre aperçu, QR et exports.
+const typographyProfiles={
+ certificate:[
+  {title:'Cinzel',recipient:'Great Vibes',body:'Lora',brand:'Montserrat'},
+  {title:'Playfair Display',recipient:'Allura',body:'EB Garamond',brand:'Montserrat'},
+  {title:'Cormorant Garamond',recipient:'Parisienne',body:'Libre Baskerville',brand:'Lato'},
+  {title:'Prata',recipient:'Alex Brush',body:'Source Serif 4',brand:'Inter'},
+  {title:'Playfair Display SC',recipient:'Dancing Script',body:'Crimson Pro',brand:'Manrope'},
+  {title:'Marcellus',recipient:'Tangerine',body:'Spectral',brand:'Open Sans'},
+  {title:'Cinzel Decorative',recipient:'Ballet',body:'Cormorant Garamond',brand:'Montserrat'},
+  {title:'Gilda Display',recipient:'Satisfy',body:'Merriweather',brand:'Lato'},
+  {title:'Libre Caslon Display',recipient:'Pinyon Script',body:'Lora',brand:'Source Sans 3'},
+  {title:'Yeseva One',recipient:'Sacramento',body:'EB Garamond',brand:'DM Sans'},
+  {title:'Fraunces',recipient:'Cookie',body:'Source Serif 4',brand:'Manrope'},
+  {title:'Bodoni Moda',recipient:'Italianno',body:'Libre Baskerville',brand:'Inter'}
+ ],
+ receipt:[
+  {title:'Montserrat',recipient:'Montserrat',body:'Inter',brand:'Montserrat'},
+  {title:'DM Sans',recipient:'DM Sans',body:'Open Sans',brand:'DM Sans'},
+  {title:'Roboto',recipient:'Roboto',body:'Roboto',brand:'Roboto'},
+  {title:'Manrope',recipient:'Manrope',body:'Nunito Sans',brand:'Manrope'},
+  {title:'Lato',recipient:'Lato',body:'Source Sans 3',brand:'Lato'},
+  {title:'IBM Plex Sans',recipient:'IBM Plex Sans',body:'IBM Plex Sans',brand:'IBM Plex Sans'},
+  {title:'Oswald',recipient:'Oswald',body:'Roboto',brand:'Oswald'},
+  {title:'Roboto Mono',recipient:'Roboto Mono',body:'IBM Plex Mono',brand:'Roboto Mono'},
+  {title:'Barlow Condensed',recipient:'Barlow Condensed',body:'Fira Sans',brand:'Barlow Condensed'},
+  {title:'Poppins',recipient:'Poppins',body:'Inter',brand:'Poppins'}
+ ],
+ letter:[
+  {title:'Libre Baskerville',recipient:'Lora',body:'Lora',brand:'Montserrat'},
+  {title:'Source Serif 4',recipient:'Source Serif 4',body:'Source Sans 3',brand:'Inter'},
+  {title:'Playfair Display',recipient:'Playfair Display',body:'Open Sans',brand:'Playfair Display'},
+  {title:'Merriweather',recipient:'Merriweather',body:'Merriweather',brand:'Lato'},
+  {title:'Spectral',recipient:'Spectral',body:'Spectral',brand:'Manrope'},
+  {title:'EB Garamond',recipient:'EB Garamond',body:'EB Garamond',brand:'Montserrat'},
+  {title:'Inter',recipient:'Inter',body:'Inter',brand:'Inter'},
+  {title:'IBM Plex Sans',recipient:'IBM Plex Sans',body:'IBM Plex Sans',brand:'IBM Plex Sans'}
+ ]
+};
+function modelIndex(id){const value=String(id||'default');const atlas=value.match(/(?:atlas|studio)-(\d+)/);if(atlas)return Math.max(0,Number(atlas[1])-1);let hash=2166136261;for(let i=0;i<value.length;i++){hash^=value.charCodeAt(i);hash=Math.imul(hash,16777619)}return hash>>>0}
+function modelTypography(id,kind){
+ const k=kind==='certificate'?'certificate':kind==='receipt'?'receipt':'letter';
+ const profiles=typographyProfiles[k],idx=modelIndex(id);
+ let profile=profiles[idx%profiles.length];
+ // Les modèles nommés gardent une identité typographique liée à leur style métier.
+ const key=String(id||'');
+ if(k==='receipt'&&key==='receipt-thermal')profile={title:'Courier Prime',recipient:'Courier Prime',body:'Courier Prime',brand:'Courier Prime'};
+ if(k==='certificate'&&key==='cert-signature')profile={title:'Playfair Display',recipient:'Great Vibes',body:'Cormorant Garamond',brand:'Cinzel'};
+ if(k==='letter'&&key==='letter-youtube-style')profile={title:'Arial',recipient:'Arial',body:'Arial',brand:'Arial'};
+ return profile;
+}
+function modelFont(id,kind='letter'){return `'${modelTypography(id,kind).body}',serif`}
+function modelTypographyStyle(id,kind){const t=modelTypography(id,kind);return `--model-font:'${t.body}',serif;--model-title-font:'${t.title}',serif;--model-recipient-font:'${t.recipient}',cursive;--model-brand-font:'${t.brand}',sans-serif;font-family:var(--model-font);`;}
 
 
 
@@ -425,7 +506,7 @@ function renderDocumentMarkup(d,qrUrl=''){
  const qr=qrUrl?`<div class="doc-qr-wrap"><img class="doc-qr" src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&margin=2&data=${encodeURIComponent(qrUrl)}" alt="QR"><span>${w.scan}</span></div>`:'';
  const signLabel=isReceipt?w.receivedBy:w.signature;
  
- const fontStyle=d.font_mode==='default'?'':`font-family:${modelFont(d.template_id)};`;
+ const fontStyle=modelTypographyStyle(d.template_id,d.kind);
  const watermark=guillocheSVG(d);
  const pw=Number(d.page_width_mm)||210,ph=Number(d.page_height_mm)||297,orientation=d.page_orientation||(pw>=ph?'landscape':'portrait');
  const pageStyle=`width:100%;aspect-ratio:${pw}/${ph};box-sizing:border-box;overflow:hidden;`;
@@ -458,6 +539,7 @@ function updatePaperInputs(){const unit=$('paperUnit').value;const dims={A4:[210
 ['paperFormat','paperOrientation','paperWidth','paperHeight','paperUnit','exportDpi'].forEach(id=>$(id)?.addEventListener('change',()=>{if(id==='paperFormat'&&$('paperFormat').value!=='custom')updatePaperInputs();$('customPaperBox').classList.toggle('hidden',$('paperFormat').value!=='custom');setPageSize()}));let previousPaperUnit=$('paperUnit').value;$('paperUnit').addEventListener('change',()=>{const next=$('paperUnit').value;if($('paperFormat').value!=='custom')updatePaperInputs();else{const convert=(v,from,to)=>{const mm=mmFromValue(v,from);return to==='cm'?mm/10:to==='in'?mm/25.4:to==='px'?mm*96/25.4:mm};$('paperWidth').value=Number(convert($('paperWidth').value,previousPaperUnit,next).toFixed(2));$('paperHeight').value=Number(convert($('paperHeight').value,previousPaperUnit,next).toFixed(2));}previousPaperUnit=next;const unitLabels={mm:'mm',cm:'cm',in:'in',px:'px'};$('paperUnitLabelW').textContent=unitLabels[next];$('paperUnitLabelH').textContent=unitLabels[next];setPageSize()});setPageSize();
 async function captureDocumentCanvas(node,wmm,hmm,dpi){
  if(!window.html2canvas)await new Promise((ok,no)=>{const x=document.createElement('script');x.src='https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js';x.onload=ok;x.onerror=no;document.head.appendChild(x)});
+ if(document.fonts?.ready)await document.fonts.ready;
  const host=document.createElement('div');host.style.cssText='position:fixed;left:0;top:0;width:'+wmm+'mm;height:'+hmm+'mm;z-index:-9999;pointer-events:none;background:#fff;overflow:hidden;';
  const clone=node.cloneNode(true);clone.removeAttribute('id');clone.style.cssText+=';display:flex;flex-direction:column;width:'+wmm+'mm;height:'+hmm+'mm;max-width:none;min-width:0;min-height:0;margin:0;box-sizing:border-box;overflow:hidden;transform:none;background:#fff;';host.appendChild(clone);document.body.appendChild(host);
  try{await Promise.all([...clone.querySelectorAll('img')].map(im=>im.decode?im.decode().catch(()=>{}):Promise.resolve()));await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));return await html2canvas(clone,{scale:dpi/96,backgroundColor:'#fff',useCORS:true,allowTaint:false,width:Math.ceil(wmm*96/25.4),height:Math.ceil(hmm*96/25.4),windowWidth:Math.max(document.documentElement.clientWidth,Math.ceil(wmm*96/25.4)),windowHeight:Math.max(document.documentElement.clientHeight,Math.ceil(hmm*96/25.4)),scrollX:0,scrollY:0});}
@@ -477,13 +559,13 @@ async function exportDocumentPdf(docData,qrUrl,filename){
 $('downloadPngBtn').onclick=()=>saveCanvas('png').catch(e=>alert(e.message));$('downloadJpgBtn').onclick=()=>saveCanvas('jpg').catch(e=>alert(e.message));
 $('downloadDocxBtn').onclick=async()=>{try{
  if(!window.docx)await new Promise((ok,no)=>{let x=document.createElement('script');x.src='https://cdn.jsdelivr.net/npm/docx@8.5.0/build/index.umd.js';x.onload=ok;x.onerror=no;document.head.appendChild(x)});
- const D=window.docx,d=getCreatedData(),w=docWords(d.language||'fr'),[pw,ph]=pageSize(),kind=d.kind||creationKind,children=[];
- const para=(txt,opts={})=>new D.Paragraph({alignment:opts.align||D.AlignmentType.LEFT,spacing:{before:opts.before||0,after:opts.after||160},children:[new D.TextRun({text:String(txt||''),bold:!!opts.bold,italic:!!opts.italic,fontSize:opts.size||22,color:opts.color||'222222'})]});
- const title=(txt)=>para(String(txt||'DOCUMENT').toUpperCase(),{align:D.AlignmentType.CENTER,bold:true,size:32,color:'7257A8',before:280,after:280});
- children.push(para(d.organization||'Chrispin Official',{align:D.AlignmentType.CENTER,bold:true,size:28,color:'48436F',after:220}));
+ const D=window.docx,d=getCreatedData(),w=docWords(d.language||'fr'),[pw,ph]=pageSize(),kind=d.kind||creationKind,children=[],typography=modelTypography(d.template_id,kind);
+ const para=(txt,opts={})=>new D.Paragraph({alignment:opts.align||D.AlignmentType.LEFT,spacing:{before:opts.before||0,after:opts.after||160},children:[new D.TextRun({text:String(txt||''),bold:!!opts.bold,italic:!!opts.italic,font:opts.font||typography.body,fontSize:opts.size||22,color:opts.color||'222222'})]});
+ const title=(txt)=>para(String(txt||'DOCUMENT').toUpperCase(),{align:D.AlignmentType.CENTER,bold:true,size:32,color:'7257A8',font:typography.title,before:280,after:280});
+ children.push(para(d.organization||'Chrispin Official',{align:D.AlignmentType.CENTER,bold:true,size:28,color:'48436F',font:typography.brand,after:220}));
  if(kind==='certificate'){
   children.push(para(w.certIntro,{align:D.AlignmentType.CENTER,size:24,color:'555555'}));
-  children.push(para(d.recipient||'—',{align:D.AlignmentType.CENTER,bold:true,size:34,color:'8A6D3C',before:300,after:300}));children.push(title(d.title));
+  children.push(para(d.recipient||'—',{align:D.AlignmentType.CENTER,bold:true,size:34,color:'8A6D3C',font:typography.recipient,before:300,after:300}));children.push(title(d.title));
   if(d.course)children.push(para(w.course+': '+d.course));if(d.duration)children.push(para(w.duration+': '+d.duration));children.push(para(d.body||kindDefaults.certificate.body));if(d.grade)children.push(para(w.grade+': '+d.grade));children.push(para(w.made+' '+dateLabel(d.date)));
  }else if(kind==='receipt'){
   children.push(title(d.title||w.receipt));children.push(para(w.client+': '+(d.recipient||'—')));children.push(para(w.service+': '+(d.service||'—')));children.push(para(w.total+': '+Number(d.amount||0).toLocaleString()+' '+(d.currency||'USD')));children.push(para(w.paid+': '+Number(d.paid||0).toLocaleString()+' '+(d.currency||'USD')));children.push(para(w.balance+': '+Math.max(0,Number(d.amount||0)-Number(d.paid||0)).toLocaleString()+' '+(d.currency||'USD')));children.push(para(w.payment+': '+(d.payment||'—')));children.push(para(w.received+': '+Number(d.paid||0).toLocaleString()+' '+(d.currency||'USD'),{bold:true,size:28,color:'7257A8'}));if(d.notes)children.push(para(d.notes));

@@ -145,6 +145,36 @@
 @media(max-width:650px){#publicDocumentPreview .document-preview{font-size:12px!important}}
 </style>
 
+
+/* === Bibliothèque 1 200 modèles : expérience éditeur visuel === */
+.template-library-bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0 4px}
+.template-library-bar #templateSearch{flex:1;min-width:220px;margin:0}
+.template-filter{display:flex;gap:7px;overflow:auto;padding:6px 0 10px;scrollbar-width:thin}
+.template-filter button{width:auto;margin:0;padding:8px 12px;border:1px solid #e4e2f5;background:#fff;color:#5a5678;box-shadow:none;white-space:nowrap;font-size:.78rem}
+.template-filter button.active{background:linear-gradient(105deg,#72d6f5,#9da9f5 52%,#bd91e8);color:#252744;border-color:transparent}
+.template-card{transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.template-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px #5e57901c}
+.template-thumb{height:190px!important;background:linear-gradient(145deg,#f8f9ff,#f1effa)!important;padding:12px!important}
+.mini-paper{height:100%!important}
+.template-card .template-use-hint{display:block;margin-top:7px;font-size:.7rem;color:#7a7691}
+.template-preview-modal{position:fixed;inset:0;z-index:1000;background:rgba(27,25,45,.58);display:none;align-items:center;justify-content:center;padding:18px}
+.template-preview-modal.open{display:flex}
+.template-preview-panel{width:min(1080px,96vw);height:min(92vh,900px);background:#f7f8ff;border-radius:24px;box-shadow:0 30px 90px #17132e66;display:flex;flex-direction:column;overflow:hidden}
+.template-preview-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 18px;background:#fff;border-bottom:1px solid #e6e3f2}
+.template-preview-head h3{margin:0;font-size:1rem;color:#45415f}
+.template-preview-actions{display:flex;gap:8px}
+.template-preview-actions button{width:auto;margin:0;padding:9px 13px}
+.template-preview-body{flex:1;overflow:auto;padding:20px;display:flex;justify-content:center;align-items:flex-start}
+.template-preview-body #templateFullPreview{width:min(760px,100%)}
+.template-preview-body .document-preview{margin:0 auto;box-shadow:0 16px 45px #3d37661f}
+.template-preview-meta{font-size:.78rem;color:#77758e;margin-top:8px}
+@media(max-width:650px){
+ .template-preview-modal{padding:8px}
+ .template-preview-panel{width:100%;height:96vh;border-radius:18px}
+ .template-preview-body{padding:10px}
+ .template-preview-body .document-preview{transform:none!important}
+ .template-library-bar #templateSearch{min-width:0}
+}
 </head>
 <body>
 <header><div class="inner"><h1>CHRISPIN OFFICIEL</h1><p id="siteSubtitle">Document Verification System</p><div class="header-tools"><select id="languageSelect" aria-label="Language"><option value="fr">🇫🇷 Français</option><option value="en">🇬🇧 English</option><option value="sw">🇹🇿 Kiswahili</option></select><div class="clock-box" id="clockInfo">Heure locale — · UTC —</div></div></div></header>
@@ -168,10 +198,23 @@
 <button type="button" class="type-card" data-kind="receipt"><span class="type-icon">🧾</span><b id="receiptKindLabel">Reçu</b><small>Paiement, acompte, vente…</small></button>
 <button type="button" class="type-card" data-kind="letter"><span class="type-icon">📄</span><b id="documentKindLabel">Document</b><small>Lettre, attestation, avis…</small></button>
 </div>
-<div class="no-print"><h3 id="templateLibraryHeading" style="font-size:1rem;margin:18px 0 8px;color:#514d70">Bibliothèque de modèles premium</h3><p id="templateCount" class="muted">500 modèles disponibles</p><input id="templateSearch" type="search" id="templateSearch" placeholder="Rechercher un design…" aria-label="Rechercher un modèle"><div id="templateGrid" class="template-gallery"></div><button type="button" class="secondary" id="loadMoreTemplates">Afficher plus de modèles</button></div>
-<div id="templateEditor" class="hidden">
+<div class="no-print"><h3 id="templateLibraryHeading" style="font-size:1rem;margin:18px 0 8px;color:#514d70">Bibliothèque de modèles premium</h3><p id="templateCount" class="muted">400 modèles disponibles</p><div class="template-library-bar"><input id="templateSearch" type="search" placeholder="Rechercher un design…" aria-label="Rechercher un modèle"></div><div id="templateFilter" class="template-filter" aria-label="Catégories de modèles"></div><div id="templateGrid" class="template-gallery"></div><button type="button" class="secondary" id="loadMoreTemplates">Afficher plus de modèles</button></div>
+<div id="templateEditor" class="hidden"><div id="selectedTemplateBanner" class="msg good">Modèle sélectionné : le design et les emplacements sont conservés pendant la saisie.</div>
 <div id="editorFields" class="editor-grid no-print"></div>
 <div class="row no-print"><button type="button" class="secondary" id="previewCreatedBtn">Actualiser l’aperçu</button><button type="button" id="saveCreatedBtn">Enregistrer dans Supabase</button></div>
+</div>
+
+<div id="templatePreviewModal" class="template-preview-modal" role="dialog" aria-modal="true" aria-labelledby="templatePreviewTitle">
+  <div class="template-preview-panel">
+    <div class="template-preview-head">
+      <div><h3 id="templatePreviewTitle">Aperçu complet du modèle</h3><div id="templatePreviewMeta" class="template-preview-meta"></div></div>
+      <div class="template-preview-actions">
+        <button type="button" class="secondary" id="closeTemplatePreview">Fermer</button>
+        <button type="button" id="useTemplateBtn">Utiliser ce modèle</button>
+      </div>
+    </div>
+    <div class="template-preview-body"><div id="templateFullPreview"></div></div>
+  </div>
 </div>
 <div id="createdMsg"></div>
 <div id="printArea"><div id="createdPreview" class="document-preview"><div class="doc-top"><div class="doc-brand">CHRISPIN OFFICIAL</div><div>Document professionnel</div></div><h3>APERÇU DU MODÈLE</h3><div class="doc-body">Sélectionnez un modèle pour afficher son aperçu.</div></div></div>
@@ -243,7 +286,7 @@ const creationTemplates={
   ['receipt-payment','Reçu de paiement','Paiement intégral'],['receipt-deposit','Reçu d’acompte','Acompte reçu'],['receipt-partial','Reçu de paiement partiel','Solde restant'],['receipt-mobile','Reçu Mobile Money','Paiement mobile'],['receipt-sale','Reçu de vente','Vente de produit'],['receipt-service','Reçu de service','Prestation'],['receipt-business','Reçu professionnel','Entreprise'],['receipt-minimal','Reçu minimal','Format simple et compact'],['receipt-luxe','Luxe noir & or','Reçu élégant à bordure dorée'],['receipt-corporate','Corporate bleu','Facturation professionnelle'],['receipt-modern','Moderne violet','Blocs graphiques et total marqué'],['receipt-emerald','Émeraude','Style premium vert profond'],['receipt-thermal','Ticket compact','Format ticket de caisse'],['receipt-clean','Blanc minimal','Mise en page claire et aérée']
  ]
 };
-// Bibliothèques étendues : 500 certificats, 500 reçus et 400 documents. + 500 motifs décoratifs sélectionnables.
+// Bibliothèques étendues : 400 certificats, 400 reçus et 400 documents. + 500 motifs décoratifs sélectionnables.
 const premiumPalettes=[
  ['Noir & or','#b99a53','#211d19','#fffdf7'],['Bleu royal','#2c5684','#173451','#f7fbff'],['Ivoire classique','#b8a17c','#514537','#fffdf7'],['Émeraude','#c5a65b','#174d42','#f8fffb'],['Bordeaux prestige','#b88b75','#542b39','#fffafa'],['Bleu nuit','#b6a1d8','#222b48','#fafaff'],['Violet impérial','#a58bd0','#49366b','#fcfaff'],['Vert sauge','#8caa91','#34513c','#fbfdf9'],['Argent & ardoise','#9ba8b8','#344252','#fbfcfe'],['Rose poudré','#c89ca9','#684653','#fffafb'],['Cuivre élégant','#bd875d','#583b2c','#fffaf5'],['Turquoise','#62aaa7','#1e5555','#f7ffff'],['Marine & champagne','#c5ad82','#263d59','#fffdf8'],['Prune','#b59ab8','#50364f','#fffaff'],['Charbon minimal','#929292','#292929','#ffffff'],['Bleu glacier','#83b9d1','#24495d','#f8fdff'],['Rouge cardinal','#c28c8c','#632e35','#fffafa'],['Olive & or','#b4a15c','#48502b','#fffef6'],['Lavande','#b7a8d8','#51466f','#fdfbff'],['Sable premium','#b69a76','#594a39','#fffdf8']
 ];
@@ -263,8 +306,8 @@ function extendLibrary(kind,target,prefix,label){
   const num=String(i+1).padStart(3,'0'); arr.push([`${prefix}-${num}`,`${label} ${num} · ${pal}`,`Design ${layout} · Collection premium ${pal}`]);
  }
 }
-extendLibrary('certificate',500,'cert-atlas','Certificat');
-extendLibrary('receipt',500,'receipt-atlas','Reçu');
+extendLibrary('certificate',400,'cert-atlas','Certificat');
+extendLibrary('receipt',400,'receipt-atlas','Reçu');
 extendLibrary('letter',400,'letter-studio','Document professionnel');
 let creationKind='certificate' ,selectedTemplate='',lastCreated=null,logoData='',signatureData='',editingCreatedId=null,currentQrUrl='';
 const kindLabels={certificate:'CERTIFICAT',letter:'DOCUMENT PROFESSIONNEL',receipt:'REÇU'};
@@ -287,22 +330,102 @@ function miniPreview(kind,id){
  return `<div class="mini-paper ${id}"${style}><div class="mini-head" style="text-align:left">CHRISPIN OFFICIAL</div><div style="margin-top:9px">Date : __________</div><div style="margin-top:8px">À l’attention de :</div><div class="mini-lines short"></div><div class="mini-title" style="text-align:left;font-size:7px">OBJET : CORRESPONDANCE</div><div class="mini-lines"></div><div class="mini-lines"></div><div class="mini-lines"></div><div class="mini-sign">Chrispin Official</div></div>`;
 }
 let templateVisibleCount=24;
+let activeTemplateFilter='all';
+function templateCategory(kind,id,name,desc){
+ const text=(id+' '+name+' '+desc).toLocaleLowerCase();
+ if(kind==='certificate'){
+  if(/academ|univers|formation|training|course/.test(text)) return 'Académique';
+  if(/mérite|excellence|prestige|luxe|royal/.test(text)) return 'Distinction';
+  if(/particip|bénévol|volunteer|event/.test(text)) return 'Événement';
+  if(/travail|service|stage|work|intern/.test(text)) return 'Professionnel';
+  return 'Classique';
+ }
+ if(kind==='receipt'){
+  if(/mobile|payment|paiement/.test(text)) return 'Paiement';
+  if(/vente|sale|service/.test(text)) return 'Commerce';
+  if(/luxe|premium|corporate/.test(text)) return 'Premium';
+  if(/thermal|ticket/.test(text)) return 'Ticket';
+  return 'Classique';
+ }
+ if(/recommand|reference|emploi|employment/.test(text)) return 'Professionnel';
+ if(/invitation|événement/.test(text)) return 'Événement';
+ if(/demande|request/.test(text)) return 'Demande';
+ if(/avis|notice/.test(text)) return 'Administratif';
+ return 'Classique';
+}
+function renderTemplateFilters(){
+ const box=$('templateFilter');if(!box)return;
+ const cats=['all',...(creationKind==='certificate'?['Académique','Distinction','Événement','Professionnel','Classique']:creationKind==='receipt'?['Paiement','Commerce','Premium','Ticket','Classique']:['Professionnel','Événement','Demande','Administratif','Classique'])];
+ box.innerHTML='';
+ cats.forEach(c=>{
+  const b=document.createElement('button');b.type='button';b.className=activeTemplateFilter===c?'active':'';
+  b.textContent=c==='all'?'Tous':c;
+  b.onclick=()=>{activeTemplateFilter=c;renderTemplateFilters();renderTemplateChoices(true)};
+  box.appendChild(b);
+ });
+}
+function openTemplatePreview(id){
+ const meta=creationTemplates[creationKind].find(x=>x[0]===id);if(!meta)return;
+ const [tid,name,desc]=meta;
+ const demo={
+  kind:creationKind,template_id:tid,number:'CHR-2026-001',recipient:'NOM DU BÉNÉFICIAIRE',
+  title:name,date:new Date().toISOString().slice(0,10),organization:'CHRISPIN OFFICIAL',
+  language:'fr',course:creationKind==='certificate'?'Formation professionnelle':'',duration:creationKind==='certificate'?'3 mois':'',
+  grade:creationKind==='certificate'?'Réussi avec distinction':'',body:kindDefaults[creationKind].body,
+  subject:creationKind==='letter'?'Objet de la correspondance':'',role:'Responsable',
+  service:creationKind==='receipt'?'Service professionnel':'',amount:'250000',paid:'250000',currency:'TZS',
+  payment:'Mobile Money',notes:'Aperçu de présentation',page_width_mm:210,page_height_mm:297,
+  page_orientation:'portrait',guilloche_style:'none',motif_id:'random',guilloche_opacity:0,
+  logo_mode:'none',signature_image:null
+ };
+ $('templatePreviewTitle').textContent=name;
+ $('templatePreviewMeta').textContent=desc+' · '+tid;
+ $('templateFullPreview').innerHTML=renderDocumentMarkup(demo,'');
+ $('templatePreviewModal').classList.add('open');
+ $('templatePreviewModal').dataset.templateId=id;
+ document.body.style.overflow='hidden';
+}
+function closeTemplatePreview(){
+ $('templatePreviewModal')?.classList.remove('open');
+ document.body.style.overflow='';
+}
+function useTemplateFromPreview(){
+ const id=$('templatePreviewModal')?.dataset.templateId;if(!id)return;
+ selectedTemplate=id;
+ const meta=creationTemplates[creationKind].find(x=>x[0]===id);
+ if(meta && $('c_title'))$('c_title').value=meta[1];
+ document.querySelectorAll('.template-card').forEach(x=>x.classList.toggle('active',x.dataset.templateId===id));
+ $('templateEditor').classList.remove('hidden');
+ $('printCreatedBtn').disabled=false;
+ $('downloadPdfDirectBtn').disabled=false;
+ refreshCreatedPreview();
+ closeTemplatePreview();
+ $('templateEditor').scrollIntoView({behavior:'smooth',block:'start'});
+}
 function renderTemplateChoices(reset=true){
  const grid=$('templateGrid');if(!grid)return;
  if(reset){templateVisibleCount=24;grid.innerHTML='';}
  const q=($('templateSearch')?.value||'').trim().toLocaleLowerCase();
- const all=creationTemplates[creationKind].filter(x=>!q||x.join(' ').toLocaleLowerCase().includes(q));
- $('templateCount').textContent=`${all.length} modèles disponibles · ${creationKind==='certificate'?'500 certificats':creationKind==='receipt'?'500 reçus':'400 documents'}`;
+ const all=creationTemplates[creationKind].filter(x=>{
+  const category=templateCategory(creationKind,x[0],x[1],x[2]);
+  return (!q||x.join(' ').toLocaleLowerCase().includes(q)) && (activeTemplateFilter==='all'||category===activeTemplateFilter);
+ });
+ $('templateCount').textContent=`${all.length} modèles affichés · ${creationKind==='certificate'?'400 certificats':creationKind==='receipt'?'400 reçus':'400 documents'} au total`;
  const slice=all.slice(0,templateVisibleCount);grid.innerHTML='';
  slice.forEach(([id,name,desc])=>{
-  const b=document.createElement('button');b.type='button';b.className='template-card'+(id===selectedTemplate?' active':'');
-  b.innerHTML=`<div class="template-thumb">${miniPreview(creationKind,id)}</div><b>${escapeHtml(name)}</b><small>${escapeHtml(desc)}</small>`;
-  b.onclick=()=>{selectedTemplate=id;const meta=creationTemplates[creationKind].find(x=>x[0]===id);$('c_title').value=meta[1];document.querySelectorAll('.template-card').forEach(x=>x.classList.remove('active'));b.classList.add('active');$('templateEditor').classList.remove('hidden');$('printCreatedBtn').disabled=false;$('downloadPdfDirectBtn').disabled=false;refreshCreatedPreview();$('templateEditor').scrollIntoView({behavior:'smooth',block:'start'});};
+  const b=document.createElement('button');b.type='button';b.className='template-card'+(id===selectedTemplate?' active':'');b.dataset.templateId=id;
+  b.innerHTML=`<div class="template-thumb">${miniPreview(creationKind,id)}</div><b>${escapeHtml(name)}</b><small>${escapeHtml(desc)}</small><span class="template-use-hint">Cliquer pour voir l’aperçu complet</span>`;
+  b.onclick=()=>openTemplatePreview(id);
   grid.appendChild(b);
  });
  const more=$('loadMoreTemplates');if(more)more.classList.toggle('hidden',all.length<=templateVisibleCount);
 }
 $('templateSearch')?.addEventListener('input',()=>renderTemplateChoices(true));
+$('closeTemplatePreview')?.addEventListener('click',closeTemplatePreview);
+$('useTemplateBtn')?.addEventListener('click',useTemplateFromPreview);
+$('templatePreviewModal')?.addEventListener('click',e=>{if(e.target.id==='templatePreviewModal')closeTemplatePreview()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('templatePreviewModal')?.classList.contains('open'))closeTemplatePreview()});
+
 $('loadMoreTemplates')?.addEventListener('click',()=>{templateVisibleCount+=24;renderTemplateChoices(false)});
 
 function field(id,label,placeholder='',wide=false,type='text'){
@@ -559,7 +682,7 @@ function editCreatedDocument(d){
  if(data.export_dpi&&$('exportDpi'))$('exportDpi').value=String(data.export_dpi);setPageSize();
  editingCreatedId=d.id;lastCreated=d;logoData=data.logo_data||'';signatureData=data.signature_image||'';
  document.querySelectorAll('#creationTypePicker [data-kind]').forEach(b=>b.classList.toggle('active',b.dataset.kind===creationKind));
- renderTemplateChoices();$('templateEditor').classList.remove('hidden');renderEditorFields({...data,number:d.document_number,title:d.document_title,recipient:d.recipient_name,template_id:selectedTemplate,expires_at:data.expires_at||d.expires_at});
+ renderTemplateFilters();renderTemplateChoices();$('templateEditor').classList.remove('hidden');renderEditorFields({...data,number:d.document_number,title:d.document_title,recipient:d.recipient_name,template_id:selectedTemplate,expires_at:data.expires_at||d.expires_at});
  $('saveCreatedBtn').textContent='Enregistrer les modifications';$('printCreatedBtn').disabled=false;$('downloadPdfDirectBtn').disabled=false;$('openCreatedQrBtn').disabled=!d.verification_token;
  currentQrUrl=d.verification_token?makeCreatedVerifyUrl(d.verification_token):'';
  refreshCreatedPreview(currentQrUrl);$('creationCenter').scrollIntoView({behavior:'smooth',block:'start'});
